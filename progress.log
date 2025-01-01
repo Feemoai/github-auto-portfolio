@@ -72824,3 +72824,5 @@
 2025-03-28 11:13:00 +0700 - fix(auth): handle feature #161
 2025-03-29 14:41:00 +0700 - docs(auth): handle feature #265
 2025-03-31 9:46:00 +0700 - chore(config): handle feature #228
+2025-01-01 9:33:00 +0700 - fix(api): optimize feature #407
+2025-01-01 14:52:00 +0700 - fix(core): remove feature #407
