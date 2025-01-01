@@ -71447,3 +71447,5 @@
 2025-03-28 9:56:00 +0700 - chore(core): update feature #171
 2025-03-29 9:29:00 +0700 - chore(auth): update feature #129
 2025-03-31 13:19:00 +0700 - feat(core): handle feature #313
+2025-01-01 16:38:00 +0700 - chore(core): remove feature #339
+2025-01-01 14:18:00 +0700 - chore(auth): remove feature #339
