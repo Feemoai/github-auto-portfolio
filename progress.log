@@ -73283,3 +73283,4 @@
 2025-03-31 13:41:00 +0700 - fix(core): update feature #185
 2025-03-31 9:5:00 +0700 - perf(api): optimize feature #185
 2025-01-01 12:30:00 +0700 - perf(ui): remove feature #203
+2025-01-02 13:13:00 +0700 - perf(config): improve feature #429
