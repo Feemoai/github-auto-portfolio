@@ -74650,3 +74650,4 @@
 2025-01-01 13:24:00 +0700 - fix(db): handle feature #385
 2025-01-01 9:3:00 +0700 - docs(auth): add feature #385
 2025-01-02 10:18:00 +0700 - docs(config): optimize feature #122
+2025-01-02 15:52:00 +0700 - fix(auth): optimize feature #122
