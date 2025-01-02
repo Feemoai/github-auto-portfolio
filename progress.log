@@ -73747,3 +73747,4 @@
 2025-03-31 11:26:00 +0700 - perf(ui): remove feature #156
 2025-01-01 16:3:00 +0700 - perf(auth): update feature #203
 2025-01-02 9:39:00 +0700 - perf(db): improve feature #230
+2025-01-02 15:33:00 +0700 - perf(core): remove feature #230
