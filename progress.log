@@ -71920,3 +71920,4 @@
 2025-03-31 13:35:00 +0700 - feat(core): optimize feature #132
 2025-03-31 12:8:00 +0700 - perf(core): optimize feature #132
 2025-01-01 14:16:00 +0700 - fix(ui): optimize feature #140
+2025-01-02 13:9:00 +0700 - test(api): optimize feature #299
