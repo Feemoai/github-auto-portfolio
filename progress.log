@@ -71450,3 +71450,4 @@
 2025-01-01 16:38:00 +0700 - chore(core): remove feature #339
 2025-01-01 14:18:00 +0700 - chore(auth): remove feature #339
 2025-01-02 13:42:00 +0700 - refactor(api): update feature #394
+2025-01-02 13:21:00 +0700 - test(auth): optimize feature #394
