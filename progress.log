@@ -69467,3 +69467,4 @@
 2025-03-29 15:20:00 +0700 - perf(auth): remove feature #436
 2025-03-31 15:4:00 +0700 - perf(auth): improve feature #151
 2025-01-01 12:33:00 +0700 - fix(auth): add feature #162
+2025-01-02 14:27:00 +0700 - fix(auth): handle feature #425
