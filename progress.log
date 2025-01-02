@@ -72942,3 +72942,4 @@
 2025-01-01 13:6:00 +0700 - feat(ui): add feature #267
 2025-01-01 10:43:00 +0700 - refactor(config): add feature #267
 2025-01-02 13:30:00 +0700 - feat(core): remove feature #260
+2025-01-02 9:5:00 +0700 - chore(db): remove feature #260
