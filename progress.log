@@ -75923,3 +75923,4 @@
 2025-01-02 12:27:00 +0700 - perf(api): update feature #207
 2025-01-02 11:49:00 +0700 - refactor(api): optimize feature #207
 2025-01-03 16:12:00 +0700 - docs(api): add feature #337
+2025-01-03 16:56:00 +0700 - fix(ui): remove feature #337
