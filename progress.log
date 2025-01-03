@@ -69595,3 +69595,5 @@
 2025-01-01 13:43:00 +0700 - test(db): remove feature #130
 2025-01-01 15:48:00 +0700 - docs(api): handle feature #130
 2025-01-02 9:30:00 +0700 - fix(ui): add feature #193
+2025-01-03 10:3:00 +0700 - test(core): update feature #154
+2025-01-03 14:32:00 +0700 - test(api): optimize feature #154
