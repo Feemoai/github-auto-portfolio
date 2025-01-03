@@ -68882,3 +68882,4 @@
 2025-03-31 13:8:00 +0700 - test(auth): remove feature #364
 2025-01-01 16:8:00 +0700 - docs(config): update feature #469
 2025-01-02 11:0:00 +0700 - refactor(db): update feature #362
+2025-01-03 11:48:00 +0700 - feat(core): remove feature #279
