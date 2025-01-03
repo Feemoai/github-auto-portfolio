@@ -73174,3 +73174,4 @@
 2025-01-01 12:42:00 +0700 - feat(core): optimize feature #423
 2025-01-02 9:1:00 +0700 - docs(ui): handle feature #414
 2025-01-02 10:6:00 +0700 - feat(db): handle feature #414
+2025-01-03 9:48:00 +0700 - perf(api): handle feature #480
