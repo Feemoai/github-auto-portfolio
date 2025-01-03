@@ -70740,3 +70740,4 @@
 2025-01-01 11:5:00 +0700 - docs(auth): handle feature #439
 2025-01-02 15:39:00 +0700 - feat(core): optimize feature #141
 2025-01-02 11:18:00 +0700 - test(auth): remove feature #141
+2025-01-03 9:5:00 +0700 - test(api): update feature #396
