@@ -72827,3 +72827,4 @@
 2025-01-01 9:33:00 +0700 - fix(api): optimize feature #407
 2025-01-01 14:52:00 +0700 - fix(core): remove feature #407
 2025-01-02 14:8:00 +0700 - chore(auth): handle feature #127
+2025-01-03 14:56:00 +0700 - feat(ui): improve feature #424
