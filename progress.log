@@ -70627,3 +70627,4 @@
 2025-01-02 11:22:00 +0700 - docs(config): remove feature #234
 2025-01-03 9:18:00 +0700 - docs(config): handle feature #253
 2025-01-04 14:39:00 +0700 - perf(ui): remove feature #208
+2025-01-04 16:45:00 +0700 - test(config): handle feature #208
