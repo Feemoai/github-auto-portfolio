@@ -75115,3 +75115,4 @@
 2025-01-02 16:30:00 +0700 - docs(api): remove feature #352
 2025-01-02 12:11:00 +0700 - chore(auth): add feature #352
 2025-01-03 12:35:00 +0700 - fix(ui): optimize feature #431
+2025-01-04 9:23:00 +0700 - fix(api): add feature #330
