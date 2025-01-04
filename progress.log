@@ -71333,3 +71333,4 @@
 2025-01-02 16:40:00 +0700 - feat(db): update feature #442
 2025-01-02 13:32:00 +0700 - chore(auth): handle feature #442
 2025-01-03 16:42:00 +0700 - perf(ui): handle feature #404
+2025-01-04 9:35:00 +0700 - fix(db): handle feature #408
