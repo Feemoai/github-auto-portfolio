@@ -69597,3 +69597,4 @@
 2025-01-02 9:30:00 +0700 - fix(ui): add feature #193
 2025-01-03 10:3:00 +0700 - test(core): update feature #154
 2025-01-03 14:32:00 +0700 - test(api): optimize feature #154
+2025-01-04 11:29:00 +0700 - perf(auth): optimize feature #159
