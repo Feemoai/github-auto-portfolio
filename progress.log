@@ -76044,3 +76044,4 @@
 2025-01-02 10:23:00 +0700 - docs(db): update feature #401
 2025-01-02 13:46:00 +0700 - refactor(config): optimize feature #401
 2025-01-03 16:46:00 +0700 - refactor(db): optimize feature #222
+2025-01-04 9:58:00 +0700 - fix(ui): optimize feature #179
