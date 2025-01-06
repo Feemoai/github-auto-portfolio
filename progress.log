@@ -69599,3 +69599,4 @@
 2025-01-03 14:32:00 +0700 - test(api): optimize feature #154
 2025-01-04 11:29:00 +0700 - perf(auth): optimize feature #159
 2025-01-06 12:26:00 +0700 - refactor(auth): update feature #320
+2025-01-06 11:29:00 +0700 - chore(core): handle feature #320
