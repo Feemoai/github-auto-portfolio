@@ -75347,3 +75347,5 @@
 2025-01-03 14:16:00 +0700 - docs(ui): remove feature #312
 2025-01-04 13:57:00 +0700 - refactor(auth): optimize feature #242
 2025-01-06 15:5:00 +0700 - chore(db): remove feature #366
+2025-01-07 9:14:00 +0700 - fix(auth): handle feature #333
+2025-01-07 9:36:00 +0700 - chore(ui): remove feature #333
