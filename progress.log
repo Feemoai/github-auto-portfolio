@@ -74656,3 +74656,4 @@
 2025-01-04 9:51:00 +0700 - feat(config): update feature #122
 2025-01-06 13:6:00 +0700 - fix(auth): handle feature #397
 2025-01-06 10:16:00 +0700 - docs(api): improve feature #397
+2025-01-07 15:14:00 +0700 - perf(auth): improve feature #280
