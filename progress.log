@@ -69005,3 +69005,4 @@
 2025-01-06 11:5:00 +0700 - test(db): optimize feature #136
 2025-01-07 9:38:00 +0700 - perf(config): handle feature #249
 2025-01-08 9:27:00 +0700 - fix(api): optimize feature #205
+2025-01-08 15:53:00 +0700 - fix(ui): optimize feature #205
