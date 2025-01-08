@@ -73755,3 +73755,4 @@
 2025-01-06 10:11:00 +0700 - perf(config): optimize feature #283
 2025-01-07 16:48:00 +0700 - refactor(api): optimize feature #386
 2025-01-07 15:22:00 +0700 - feat(ui): remove feature #386
+2025-01-08 15:45:00 +0700 - chore(core): add feature #222
