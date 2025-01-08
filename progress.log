@@ -73641,3 +73641,5 @@
 2025-01-04 12:0:00 +0700 - perf(config): optimize feature #353
 2025-01-06 10:24:00 +0700 - docs(auth): improve feature #475
 2025-01-07 10:42:00 +0700 - chore(ui): add feature #103
+2025-01-08 9:34:00 +0700 - perf(ui): remove feature #153
+2025-01-08 9:46:00 +0700 - fix(core): add feature #153
