@@ -73291,3 +73291,4 @@
 2025-01-06 15:7:00 +0700 - perf(api): improve feature #305
 2025-01-07 10:7:00 +0700 - feat(api): handle feature #119
 2025-01-07 11:32:00 +0700 - fix(api): remove feature #119
+2025-01-08 9:21:00 +0700 - perf(db): improve feature #344
