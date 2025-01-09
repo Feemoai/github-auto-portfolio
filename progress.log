@@ -73182,3 +73182,5 @@
 2025-01-07 12:47:00 +0700 - test(api): improve feature #294
 2025-01-08 12:37:00 +0700 - refactor(core): update feature #191
 2025-01-08 16:44:00 +0700 - chore(core): improve feature #191
+2025-01-09 9:36:00 +0700 - refactor(core): optimize feature #149
+2025-01-09 9:31:00 +0700 - feat(db): optimize feature #149
