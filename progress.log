@@ -70403,3 +70403,5 @@
 2025-01-07 11:6:00 +0700 - test(core): add feature #122
 2025-01-08 16:59:00 +0700 - perf(core): add feature #342
 2025-01-08 10:22:00 +0700 - chore(api): remove feature #342
+2025-01-09 15:15:00 +0700 - fix(core): remove feature #252
+2025-01-09 12:25:00 +0700 - test(api): update feature #252
