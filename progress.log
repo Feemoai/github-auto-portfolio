@@ -75585,3 +75585,5 @@
 2025-01-07 10:54:00 +0700 - docs(core): handle feature #367
 2025-01-07 9:2:00 +0700 - fix(ui): optimize feature #367
 2025-01-08 16:36:00 +0700 - feat(core): optimize feature #298
+2025-01-09 11:56:00 +0700 - refactor(db): add feature #402
+2025-01-09 10:5:00 +0700 - fix(db): handle feature #402
