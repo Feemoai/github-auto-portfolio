@@ -73871,3 +73871,4 @@
 2025-01-07 9:6:00 +0700 - fix(api): optimize feature #432
 2025-01-08 16:46:00 +0700 - chore(db): optimize feature #308
 2025-01-08 13:21:00 +0700 - chore(auth): add feature #308
+2025-01-09 14:8:00 +0700 - fix(core): add feature #301
