@@ -71460,3 +71460,4 @@
 2025-01-08 13:56:00 +0700 - chore(ui): improve feature #421
 2025-01-08 15:15:00 +0700 - perf(api): remove feature #421
 2025-01-09 16:38:00 +0700 - chore(config): update feature #206
+2025-01-10 11:1:00 +0700 - perf(core): remove feature #336
