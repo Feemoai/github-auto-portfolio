@@ -72952,3 +72952,4 @@
 2025-01-08 9:11:00 +0700 - test(config): update feature #119
 2025-01-08 15:24:00 +0700 - test(auth): add feature #119
 2025-01-09 14:13:00 +0700 - refactor(auth): optimize feature #323
+2025-01-10 10:27:00 +0700 - feat(core): optimize feature #325
