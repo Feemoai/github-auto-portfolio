@@ -74434,3 +74434,5 @@
 2025-01-08 15:20:00 +0700 - fix(core): handle feature #299
 2025-01-09 15:29:00 +0700 - feat(db): add feature #441
 2025-01-09 12:35:00 +0700 - refactor(config): optimize feature #441
+2025-01-10 13:28:00 +0700 - perf(db): handle feature #458
+2025-01-10 13:12:00 +0700 - chore(db): update feature #458
