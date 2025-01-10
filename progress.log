@@ -74325,3 +74325,5 @@
 2025-01-08 12:50:00 +0700 - test(auth): handle feature #388
 2025-01-09 10:34:00 +0700 - chore(ui): add feature #494
 2025-01-09 13:5:00 +0700 - chore(core): improve feature #494
+2025-01-10 15:49:00 +0700 - docs(core): update feature #326
+2025-01-10 10:5:00 +0700 - feat(config): remove feature #326
