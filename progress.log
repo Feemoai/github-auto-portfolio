@@ -69721,3 +69721,5 @@
 2025-01-09 9:42:00 +0700 - perf(core): handle feature #313
 2025-01-09 13:30:00 +0700 - chore(core): update feature #313
 2025-01-10 13:41:00 +0700 - test(config): optimize feature #194
+2025-01-11 16:12:00 +0700 - docs(api): handle feature #476
+2025-01-11 10:17:00 +0700 - docs(api): improve feature #476
