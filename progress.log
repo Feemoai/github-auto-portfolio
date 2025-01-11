@@ -73647,3 +73647,4 @@
 2025-01-09 11:56:00 +0700 - docs(db): handle feature #464
 2025-01-10 11:30:00 +0700 - feat(core): optimize feature #273
 2025-01-10 12:40:00 +0700 - docs(config): handle feature #273
+2025-01-11 15:44:00 +0700 - fix(core): update feature #243
