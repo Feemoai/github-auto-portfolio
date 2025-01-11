@@ -69249,3 +69249,4 @@
 2025-01-09 10:52:00 +0700 - perf(auth): remove feature #399
 2025-01-10 14:22:00 +0700 - docs(auth): improve feature #400
 2025-01-10 12:16:00 +0700 - chore(db): improve feature #400
+2025-01-11 9:9:00 +0700 - chore(db): handle feature #126
