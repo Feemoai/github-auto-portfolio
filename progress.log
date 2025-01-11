@@ -68667,3 +68667,4 @@
 2025-01-09 10:48:00 +0700 - feat(db): optimize feature #113
 2025-01-10 9:38:00 +0700 - chore(ui): handle feature #152
 2025-01-10 9:10:00 +0700 - refactor(config): add feature #152
+2025-01-11 12:17:00 +0700 - perf(config): add feature #266
