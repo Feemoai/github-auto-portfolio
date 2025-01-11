@@ -70182,3 +70182,5 @@
 2025-01-09 11:44:00 +0700 - fix(core): improve feature #389
 2025-01-10 15:15:00 +0700 - fix(ui): handle feature #481
 2025-01-10 9:17:00 +0700 - docs(auth): add feature #481
+2025-01-11 12:35:00 +0700 - perf(auth): add feature #414
+2025-01-11 9:51:00 +0700 - fix(ui): handle feature #414
