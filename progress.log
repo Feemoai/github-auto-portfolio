@@ -69010,3 +69010,4 @@
 2025-01-09 15:9:00 +0700 - refactor(core): optimize feature #283
 2025-01-10 16:54:00 +0700 - chore(config): optimize feature #330
 2025-01-10 12:41:00 +0700 - fix(auth): remove feature #330
+2025-01-11 14:15:00 +0700 - perf(config): handle feature #171
