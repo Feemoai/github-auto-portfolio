@@ -72391,3 +72391,4 @@
 2025-01-10 9:26:00 +0700 - docs(core): handle feature #435
 2025-01-11 16:49:00 +0700 - feat(db): handle feature #162
 2025-01-13 15:9:00 +0700 - docs(api): add feature #292
+2025-01-13 10:38:00 +0700 - refactor(db): optimize feature #292
