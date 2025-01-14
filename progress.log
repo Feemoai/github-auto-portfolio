@@ -70186,3 +70186,4 @@
 2025-01-11 9:51:00 +0700 - fix(ui): handle feature #414
 2025-01-13 10:42:00 +0700 - docs(core): handle feature #312
 2025-01-14 10:20:00 +0700 - fix(auth): update feature #308
+2025-01-14 13:52:00 +0700 - fix(ui): remove feature #308
