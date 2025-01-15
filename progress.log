@@ -70074,3 +70074,5 @@
 2025-01-13 13:34:00 +0700 - test(api): add feature #102
 2025-01-14 9:6:00 +0700 - test(core): handle feature #386
 2025-01-14 12:47:00 +0700 - docs(api): optimize feature #386
+2025-01-15 11:48:00 +0700 - test(api): handle feature #122
+2025-01-15 13:55:00 +0700 - test(core): optimize feature #122
