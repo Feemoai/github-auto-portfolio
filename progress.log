@@ -75130,3 +75130,4 @@
 2025-01-14 11:18:00 +0700 - feat(core): optimize feature #357
 2025-01-14 11:26:00 +0700 - fix(ui): add feature #357
 2025-01-15 10:28:00 +0700 - refactor(ui): add feature #196
+2025-01-15 15:40:00 +0700 - test(api): handle feature #196
