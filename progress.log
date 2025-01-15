@@ -70641,3 +70641,4 @@
 2025-01-13 16:41:00 +0700 - test(ui): remove feature #379
 2025-01-14 10:3:00 +0700 - chore(core): remove feature #345
 2025-01-14 9:26:00 +0700 - feat(config): improve feature #345
+2025-01-15 12:46:00 +0700 - chore(auth): optimize feature #361
