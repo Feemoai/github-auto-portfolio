@@ -71112,3 +71112,4 @@
 2025-01-13 15:11:00 +0700 - perf(db): remove feature #104
 2025-01-13 16:51:00 +0700 - perf(core): improve feature #104
 2025-01-14 11:22:00 +0700 - test(ui): update feature #483
+2025-01-15 12:59:00 +0700 - fix(ui): handle feature #301
