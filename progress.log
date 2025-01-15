@@ -75591,3 +75591,4 @@
 2025-01-11 13:10:00 +0700 - chore(db): remove feature #141
 2025-01-13 16:5:00 +0700 - perf(ui): handle feature #114
 2025-01-14 14:43:00 +0700 - docs(auth): improve feature #403
+2025-01-15 10:59:00 +0700 - perf(core): handle feature #153
