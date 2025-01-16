@@ -73882,3 +73882,4 @@
 2025-01-14 16:35:00 +0700 - docs(ui): optimize feature #269
 2025-01-15 11:2:00 +0700 - docs(auth): improve feature #398
 2025-01-15 10:13:00 +0700 - chore(core): add feature #398
+2025-01-16 12:42:00 +0700 - refactor(ui): handle feature #359
