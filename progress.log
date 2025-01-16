@@ -72844,3 +72844,5 @@
 2025-01-14 14:44:00 +0700 - perf(db): handle feature #482
 2025-01-15 14:33:00 +0700 - refactor(core): improve feature #404
 2025-01-15 15:31:00 +0700 - fix(ui): remove feature #404
+2025-01-16 15:38:00 +0700 - test(ui): handle feature #154
+2025-01-16 15:11:00 +0700 - fix(auth): remove feature #154
