@@ -71819,3 +71819,4 @@
 2025-01-13 14:28:00 +0700 - perf(core): add feature #336
 2025-01-14 16:51:00 +0700 - feat(api): optimize feature #461
 2025-01-15 16:30:00 +0700 - fix(db): handle feature #239
+2025-01-16 11:25:00 +0700 - fix(core): improve feature #396
