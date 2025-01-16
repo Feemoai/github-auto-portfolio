@@ -76179,3 +76179,4 @@
 2025-01-13 11:14:00 +0700 - chore(auth): update feature #429
 2025-01-14 15:15:00 +0700 - docs(api): update feature #219
 2025-01-15 14:3:00 +0700 - perf(api): optimize feature #403
+2025-01-16 15:24:00 +0700 - perf(core): handle feature #333
