@@ -75131,3 +75131,5 @@
 2025-01-14 11:26:00 +0700 - fix(ui): add feature #357
 2025-01-15 10:28:00 +0700 - refactor(ui): add feature #196
 2025-01-15 15:40:00 +0700 - test(api): handle feature #196
+2025-01-16 12:21:00 +0700 - docs(auth): remove feature #462
+2025-01-16 11:17:00 +0700 - docs(config): optimize feature #462
