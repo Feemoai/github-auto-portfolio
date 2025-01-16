@@ -72053,3 +72053,4 @@
 2025-01-15 11:39:00 +0700 - feat(api): remove feature #171
 2025-01-15 13:6:00 +0700 - docs(config): optimize feature #171
 2025-01-16 13:30:00 +0700 - test(db): handle feature #382
+2025-01-16 12:44:00 +0700 - refactor(db): remove feature #382
