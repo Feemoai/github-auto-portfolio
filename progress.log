@@ -72959,3 +72959,4 @@
 2025-01-14 10:56:00 +0700 - perf(db): remove feature #168
 2025-01-15 13:8:00 +0700 - perf(ui): optimize feature #278
 2025-01-15 16:31:00 +0700 - chore(config): remove feature #278
+2025-01-16 14:32:00 +0700 - refactor(ui): remove feature #134
