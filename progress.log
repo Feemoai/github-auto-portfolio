@@ -76060,3 +76060,5 @@
 2025-01-14 15:58:00 +0700 - perf(config): improve feature #465
 2025-01-15 14:30:00 +0700 - fix(ui): improve feature #129
 2025-01-15 12:15:00 +0700 - perf(db): remove feature #129
+2025-01-16 13:50:00 +0700 - feat(db): handle feature #388
+2025-01-16 15:29:00 +0700 - feat(config): remove feature #388
