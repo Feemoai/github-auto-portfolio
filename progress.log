@@ -71114,3 +71114,5 @@
 2025-01-14 11:22:00 +0700 - test(ui): update feature #483
 2025-01-15 12:59:00 +0700 - fix(ui): handle feature #301
 2025-01-15 12:22:00 +0700 - fix(core): add feature #301
+2025-01-16 14:2:00 +0700 - chore(config): update feature #151
+2025-01-16 15:14:00 +0700 - perf(core): handle feature #151
