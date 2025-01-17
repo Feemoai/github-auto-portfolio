@@ -75250,3 +75250,4 @@
 2025-01-15 15:19:00 +0700 - chore(api): add feature #194
 2025-01-15 11:21:00 +0700 - feat(core): remove feature #194
 2025-01-16 14:14:00 +0700 - fix(db): improve feature #394
+2025-01-17 16:20:00 +0700 - feat(db): optimize feature #385
