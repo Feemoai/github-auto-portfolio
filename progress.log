@@ -76062,3 +76062,4 @@
 2025-01-15 12:15:00 +0700 - perf(db): remove feature #129
 2025-01-16 13:50:00 +0700 - feat(db): handle feature #388
 2025-01-16 15:29:00 +0700 - feat(config): remove feature #388
+2025-01-17 9:25:00 +0700 - fix(api): improve feature #382
