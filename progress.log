@@ -74670,3 +74670,4 @@
 2025-01-15 15:27:00 +0700 - fix(auth): update feature #150
 2025-01-16 12:47:00 +0700 - refactor(api): update feature #119
 2025-01-16 11:54:00 +0700 - chore(api): optimize feature #119
+2025-01-17 11:38:00 +0700 - chore(config): add feature #363
