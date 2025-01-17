@@ -69728,3 +69728,4 @@
 2025-01-15 10:27:00 +0700 - fix(api): update feature #314
 2025-01-16 9:51:00 +0700 - perf(config): add feature #175
 2025-01-16 9:0:00 +0700 - perf(ui): improve feature #175
+2025-01-17 15:34:00 +0700 - feat(core): handle feature #268
