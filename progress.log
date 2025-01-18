@@ -70645,3 +70645,4 @@
 2025-01-16 10:12:00 +0700 - docs(auth): remove feature #308
 2025-01-17 11:22:00 +0700 - feat(ui): add feature #317
 2025-01-17 12:3:00 +0700 - test(db): update feature #317
+2025-01-18 11:37:00 +0700 - fix(db): update feature #387
