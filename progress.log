@@ -70760,3 +70760,4 @@
 2025-01-17 10:50:00 +0700 - fix(auth): remove feature #392
 2025-01-17 14:58:00 +0700 - docs(db): optimize feature #392
 2025-01-18 14:28:00 +0700 - fix(ui): handle feature #371
+2025-01-18 12:6:00 +0700 - test(auth): handle feature #371
