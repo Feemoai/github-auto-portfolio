@@ -69960,3 +69960,4 @@
 2025-01-16 9:55:00 +0700 - perf(ui): remove feature #465
 2025-01-16 9:44:00 +0700 - chore(auth): optimize feature #465
 2025-01-17 10:39:00 +0700 - docs(config): update feature #303
+2025-01-18 14:39:00 +0700 - fix(core): remove feature #305
