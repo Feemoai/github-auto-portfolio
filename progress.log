@@ -73306,3 +73306,4 @@
 2025-01-18 10:26:00 +0700 - chore(api): handle feature #258
 2025-01-18 12:45:00 +0700 - chore(core): update feature #258
 2025-01-20 15:56:00 +0700 - docs(auth): update feature #327
+2025-01-20 14:24:00 +0700 - perf(db): add feature #327
