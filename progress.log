@@ -75828,3 +75828,5 @@
 2025-01-17 15:8:00 +0700 - test(api): handle feature #140
 2025-01-17 9:52:00 +0700 - refactor(core): update feature #140
 2025-01-18 11:22:00 +0700 - docs(config): improve feature #469
+2025-01-20 9:23:00 +0700 - refactor(ui): remove feature #293
+2025-01-20 12:48:00 +0700 - test(config): handle feature #293
