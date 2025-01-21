@@ -74002,3 +74002,5 @@
 2025-01-18 11:0:00 +0700 - chore(auth): remove feature #101
 2025-01-20 11:4:00 +0700 - refactor(config): remove feature #346
 2025-01-20 12:12:00 +0700 - docs(core): add feature #346
+2025-01-21 10:3:00 +0700 - test(ui): handle feature #232
+2025-01-21 11:22:00 +0700 - docs(ui): add feature #232
