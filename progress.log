@@ -72969,3 +72969,4 @@
 2025-01-20 9:2:00 +0700 - fix(config): add feature #360
 2025-01-21 12:3:00 +0700 - fix(config): optimize feature #324
 2025-01-21 13:48:00 +0700 - feat(ui): handle feature #324
+2025-01-22 10:33:00 +0700 - perf(ui): add feature #317
