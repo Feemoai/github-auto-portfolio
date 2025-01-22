@@ -76069,3 +76069,4 @@
 2025-01-20 11:11:00 +0700 - docs(core): handle feature #323
 2025-01-21 13:44:00 +0700 - feat(db): add feature #372
 2025-01-21 16:50:00 +0700 - chore(config): add feature #372
+2025-01-22 14:10:00 +0700 - fix(db): remove feature #196
