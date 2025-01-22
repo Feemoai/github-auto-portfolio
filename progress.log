@@ -74109,3 +74109,5 @@
 2025-01-18 10:9:00 +0700 - test(api): update feature #396
 2025-01-20 16:19:00 +0700 - perf(auth): improve feature #351
 2025-01-21 10:32:00 +0700 - feat(core): handle feature #312
+2025-01-22 12:13:00 +0700 - feat(ui): remove feature #115
+2025-01-22 13:16:00 +0700 - feat(config): add feature #115
