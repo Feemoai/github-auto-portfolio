@@ -69619,3 +69619,4 @@
 2025-01-21 10:6:00 +0700 - perf(config): handle feature #291
 2025-01-21 13:16:00 +0700 - fix(ui): remove feature #291
 2025-01-22 11:13:00 +0700 - feat(auth): update feature #163
+2025-01-22 13:1:00 +0700 - refactor(auth): improve feature #163
