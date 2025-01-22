@@ -73419,3 +73419,4 @@
 2025-01-20 16:37:00 +0700 - test(core): improve feature #110
 2025-01-21 15:44:00 +0700 - fix(core): handle feature #446
 2025-01-22 13:47:00 +0700 - chore(ui): handle feature #327
+2025-01-22 13:0:00 +0700 - feat(config): remove feature #327
