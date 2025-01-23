@@ -74449,3 +74449,4 @@
 2025-01-21 10:17:00 +0700 - feat(config): handle feature #217
 2025-01-21 16:24:00 +0700 - docs(auth): remove feature #217
 2025-01-22 15:10:00 +0700 - fix(core): update feature #332
+2025-01-23 10:21:00 +0700 - chore(ui): handle feature #251
