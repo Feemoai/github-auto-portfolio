@@ -73772,3 +73772,5 @@
 2025-01-20 13:46:00 +0700 - test(api): add feature #173
 2025-01-21 14:22:00 +0700 - fix(api): remove feature #136
 2025-01-22 12:17:00 +0700 - feat(config): handle feature #344
+2025-01-23 13:6:00 +0700 - chore(auth): improve feature #369
+2025-01-23 10:30:00 +0700 - feat(api): optimize feature #369
