@@ -72061,3 +72061,4 @@
 2025-01-21 12:21:00 +0700 - docs(auth): handle feature #318
 2025-01-22 16:10:00 +0700 - feat(auth): remove feature #291
 2025-01-22 15:48:00 +0700 - fix(core): update feature #291
+2025-01-23 9:1:00 +0700 - perf(auth): optimize feature #236
