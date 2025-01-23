@@ -69373,3 +69373,5 @@
 2025-01-21 9:3:00 +0700 - docs(config): remove feature #230
 2025-01-21 11:5:00 +0700 - fix(core): improve feature #230
 2025-01-22 14:5:00 +0700 - chore(auth): optimize feature #320
+2025-01-23 12:12:00 +0700 - perf(core): remove feature #242
+2025-01-23 14:3:00 +0700 - chore(db): remove feature #242
