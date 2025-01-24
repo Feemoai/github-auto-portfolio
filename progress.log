@@ -70768,3 +70768,4 @@
 2025-01-22 12:4:00 +0700 - refactor(db): add feature #214
 2025-01-23 15:43:00 +0700 - test(ui): optimize feature #497
 2025-01-23 10:3:00 +0700 - fix(db): handle feature #497
+2025-01-24 13:2:00 +0700 - fix(ui): remove feature #405
