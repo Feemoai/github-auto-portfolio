@@ -74112,3 +74112,5 @@
 2025-01-22 12:13:00 +0700 - feat(ui): remove feature #115
 2025-01-22 13:16:00 +0700 - feat(config): add feature #115
 2025-01-23 13:27:00 +0700 - chore(auth): update feature #227
+2025-01-24 14:9:00 +0700 - perf(api): optimize feature #412
+2025-01-24 15:47:00 +0700 - feat(auth): optimize feature #412
