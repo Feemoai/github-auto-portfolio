@@ -69736,3 +69736,4 @@
 2025-01-21 13:10:00 +0700 - chore(core): improve feature #367
 2025-01-22 13:43:00 +0700 - chore(config): remove feature #297
 2025-01-23 13:6:00 +0700 - chore(config): optimize feature #191
+2025-01-24 11:12:00 +0700 - fix(api): handle feature #266
