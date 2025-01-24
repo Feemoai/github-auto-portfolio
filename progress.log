@@ -74007,3 +74007,4 @@
 2025-01-22 15:18:00 +0700 - fix(auth): update feature #452
 2025-01-23 16:22:00 +0700 - feat(db): remove feature #429
 2025-01-23 16:0:00 +0700 - feat(config): optimize feature #429
+2025-01-24 9:15:00 +0700 - fix(core): add feature #253
