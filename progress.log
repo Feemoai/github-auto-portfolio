@@ -73891,3 +73891,4 @@
 2025-01-22 10:1:00 +0700 - refactor(core): handle feature #301
 2025-01-23 11:57:00 +0700 - chore(ui): update feature #487
 2025-01-23 13:4:00 +0700 - perf(config): optimize feature #487
+2025-01-24 11:29:00 +0700 - fix(core): add feature #274
