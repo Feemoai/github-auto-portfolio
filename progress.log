@@ -70537,3 +70537,4 @@
 2025-01-22 10:40:00 +0700 - chore(api): optimize feature #304
 2025-01-23 9:44:00 +0700 - test(ui): handle feature #378
 2025-01-23 9:54:00 +0700 - fix(api): add feature #378
+2025-01-24 12:22:00 +0700 - feat(ui): remove feature #269
