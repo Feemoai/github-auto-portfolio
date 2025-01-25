@@ -74009,3 +74009,5 @@
 2025-01-23 16:0:00 +0700 - feat(config): optimize feature #429
 2025-01-24 9:15:00 +0700 - fix(core): add feature #253
 2025-01-24 11:22:00 +0700 - refactor(api): optimize feature #253
+2025-01-25 14:49:00 +0700 - test(core): optimize feature #468
+2025-01-25 10:40:00 +0700 - refactor(core): handle feature #468
