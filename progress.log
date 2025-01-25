@@ -75258,3 +75258,4 @@
 2025-01-22 10:6:00 +0700 - fix(api): remove feature #153
 2025-01-23 13:53:00 +0700 - feat(auth): add feature #243
 2025-01-24 13:47:00 +0700 - feat(auth): add feature #300
+2025-01-25 16:53:00 +0700 - feat(auth): optimize feature #486
