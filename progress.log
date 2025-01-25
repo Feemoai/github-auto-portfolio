@@ -74565,3 +74565,4 @@
 2025-01-23 14:14:00 +0700 - docs(ui): update feature #383
 2025-01-24 16:21:00 +0700 - feat(api): improve feature #305
 2025-01-24 13:49:00 +0700 - docs(config): handle feature #305
+2025-01-25 16:0:00 +0700 - test(config): remove feature #482
