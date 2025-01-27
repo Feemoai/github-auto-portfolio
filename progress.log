@@ -75260,3 +75260,4 @@
 2025-01-24 13:47:00 +0700 - feat(auth): add feature #300
 2025-01-25 16:53:00 +0700 - feat(auth): optimize feature #486
 2025-01-27 15:51:00 +0700 - fix(api): update feature #327
+2025-01-27 16:30:00 +0700 - perf(ui): handle feature #327
