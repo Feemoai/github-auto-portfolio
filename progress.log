@@ -69149,3 +69149,4 @@
 2025-01-25 13:47:00 +0700 - docs(ui): improve feature #258
 2025-01-25 13:51:00 +0700 - feat(api): improve feature #258
 2025-01-27 16:54:00 +0700 - perf(config): optimize feature #335
+2025-01-28 15:54:00 +0700 - chore(config): remove feature #260
