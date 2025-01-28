@@ -72857,3 +72857,4 @@
 2025-01-24 9:26:00 +0700 - test(core): optimize feature #186
 2025-01-25 15:26:00 +0700 - fix(core): improve feature #191
 2025-01-27 11:5:00 +0700 - perf(db): optimize feature #499
+2025-01-28 9:4:00 +0700 - test(api): handle feature #270
