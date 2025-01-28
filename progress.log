@@ -69381,3 +69381,4 @@
 2025-01-27 11:33:00 +0700 - docs(core): improve feature #414
 2025-01-27 13:38:00 +0700 - fix(api): optimize feature #414
 2025-01-28 14:52:00 +0700 - chore(ui): handle feature #139
+2025-01-28 11:18:00 +0700 - test(ui): add feature #139
