@@ -70542,3 +70542,4 @@
 2025-01-25 12:47:00 +0700 - feat(auth): update feature #289
 2025-01-27 10:59:00 +0700 - fix(config): handle feature #328
 2025-01-28 16:8:00 +0700 - perf(api): remove feature #162
+2025-01-28 15:15:00 +0700 - perf(ui): update feature #162
