@@ -71014,3 +71014,4 @@
 2025-01-27 16:7:00 +0700 - feat(auth): optimize feature #273
 2025-01-27 15:20:00 +0700 - docs(auth): remove feature #273
 2025-01-28 16:29:00 +0700 - fix(ui): handle feature #344
+2025-01-28 14:41:00 +0700 - perf(auth): improve feature #344
