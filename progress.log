@@ -72635,3 +72635,5 @@
 2025-01-27 15:56:00 +0700 - test(db): optimize feature #497
 2025-01-28 9:39:00 +0700 - feat(db): add feature #294
 2025-01-28 12:43:00 +0700 - feat(api): add feature #294
+2025-01-29 13:1:00 +0700 - refactor(core): optimize feature #321
+2025-01-29 16:50:00 +0700 - feat(core): handle feature #321
