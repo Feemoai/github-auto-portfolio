@@ -71604,3 +71604,4 @@
 2025-01-27 9:33:00 +0700 - chore(db): handle feature #408
 2025-01-28 9:43:00 +0700 - feat(config): update feature #161
 2025-01-28 9:23:00 +0700 - test(ui): add feature #161
+2025-01-29 11:56:00 +0700 - test(config): optimize feature #165
