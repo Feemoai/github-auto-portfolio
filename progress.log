@@ -71605,3 +71605,4 @@
 2025-01-28 9:43:00 +0700 - feat(config): update feature #161
 2025-01-28 9:23:00 +0700 - test(ui): add feature #161
 2025-01-29 11:56:00 +0700 - test(config): optimize feature #165
+2025-01-30 15:49:00 +0700 - refactor(api): improve feature #493
