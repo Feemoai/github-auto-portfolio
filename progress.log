@@ -70545,3 +70545,5 @@
 2025-01-28 15:15:00 +0700 - perf(ui): update feature #162
 2025-01-29 15:26:00 +0700 - chore(ui): improve feature #239
 2025-01-29 9:25:00 +0700 - fix(core): remove feature #239
+2025-01-30 9:59:00 +0700 - docs(core): add feature #418
+2025-01-30 10:6:00 +0700 - fix(core): optimize feature #418
