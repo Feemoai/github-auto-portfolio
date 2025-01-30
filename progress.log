@@ -76430,3 +76430,5 @@
 2025-01-28 10:53:00 +0700 - chore(auth): handle feature #325
 2025-01-29 11:25:00 +0700 - feat(ui): handle feature #298
 2025-01-29 15:11:00 +0700 - chore(ui): handle feature #298
+2025-01-30 9:50:00 +0700 - docs(core): optimize feature #284
+2025-01-30 12:59:00 +0700 - chore(auth): remove feature #284
