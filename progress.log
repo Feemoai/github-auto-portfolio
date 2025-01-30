@@ -71484,3 +71484,4 @@
 2025-01-28 14:30:00 +0700 - refactor(auth): update feature #113
 2025-01-29 13:58:00 +0700 - feat(auth): remove feature #429
 2025-01-29 11:40:00 +0700 - chore(db): remove feature #429
+2025-01-30 11:20:00 +0700 - fix(api): remove feature #411
