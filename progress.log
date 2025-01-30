@@ -68804,3 +68804,4 @@
 2025-01-29 9:36:00 +0700 - feat(core): handle feature #191
 2025-01-29 15:39:00 +0700 - chore(api): update feature #191
 2025-01-30 11:51:00 +0700 - perf(auth): optimize feature #447
+2025-01-30 14:31:00 +0700 - test(config): remove feature #447
