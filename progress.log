@@ -74800,3 +74800,5 @@
 2025-01-28 16:37:00 +0700 - feat(ui): improve feature #233
 2025-01-28 12:17:00 +0700 - test(auth): add feature #233
 2025-01-29 13:9:00 +0700 - test(config): update feature #173
+2025-01-30 10:13:00 +0700 - refactor(config): update feature #222
+2025-01-30 10:28:00 +0700 - chore(core): handle feature #222
