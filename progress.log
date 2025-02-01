@@ -71018,3 +71018,5 @@
 2025-01-29 16:33:00 +0700 - perf(auth): optimize feature #227
 2025-01-30 12:49:00 +0700 - refactor(core): optimize feature #246
 2025-01-31 9:51:00 +0700 - fix(auth): handle feature #395
+2025-02-01 15:51:00 +0700 - refactor(auth): remove feature #324
+2025-02-01 12:13:00 +0700 - fix(auth): optimize feature #324
