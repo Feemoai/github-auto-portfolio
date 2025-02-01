@@ -72417,3 +72417,5 @@
 2025-01-30 15:34:00 +0700 - feat(auth): improve feature #484
 2025-01-31 9:5:00 +0700 - fix(ui): add feature #143
 2025-01-31 14:0:00 +0700 - docs(config): improve feature #143
+2025-02-01 13:46:00 +0700 - chore(auth): update feature #330
+2025-02-01 10:41:00 +0700 - feat(config): remove feature #330
