@@ -73784,3 +73784,4 @@
 2025-01-30 15:46:00 +0700 - docs(config): update feature #339
 2025-01-31 14:23:00 +0700 - perf(ui): handle feature #362
 2025-01-31 14:11:00 +0700 - test(ui): optimize feature #362
+2025-02-01 15:48:00 +0700 - fix(core): add feature #397
