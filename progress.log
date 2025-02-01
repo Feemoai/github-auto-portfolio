@@ -71843,3 +71843,4 @@
 2025-01-31 16:31:00 +0700 - docs(config): optimize feature #276
 2025-01-31 11:18:00 +0700 - test(config): handle feature #276
 2025-02-01 16:39:00 +0700 - feat(auth): update feature #299
+2025-02-01 14:13:00 +0700 - docs(auth): remove feature #299
