@@ -73674,3 +73674,4 @@
 2025-01-31 16:0:00 +0700 - chore(db): remove feature #357
 2025-01-31 15:40:00 +0700 - docs(db): optimize feature #357
 2025-02-01 15:42:00 +0700 - chore(api): handle feature #221
+2025-02-03 15:22:00 +0700 - test(api): handle feature #207
