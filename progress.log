@@ -74353,3 +74353,4 @@
 2025-01-31 9:56:00 +0700 - chore(db): handle feature #460
 2025-02-01 9:32:00 +0700 - feat(db): add feature #166
 2025-02-03 12:53:00 +0700 - chore(core): optimize feature #102
+2025-02-03 16:40:00 +0700 - perf(db): remove feature #102
