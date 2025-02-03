@@ -74576,3 +74576,4 @@
 2025-01-31 12:50:00 +0700 - perf(api): optimize feature #324
 2025-02-01 12:15:00 +0700 - feat(api): handle feature #455
 2025-02-01 10:56:00 +0700 - chore(core): add feature #455
+2025-02-03 11:14:00 +0700 - perf(db): optimize feature #431
