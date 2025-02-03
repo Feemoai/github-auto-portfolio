@@ -72751,3 +72751,4 @@
 2025-01-31 15:51:00 +0700 - chore(config): remove feature #381
 2025-01-31 10:41:00 +0700 - refactor(db): remove feature #381
 2025-02-01 15:56:00 +0700 - docs(auth): improve feature #226
+2025-02-03 11:26:00 +0700 - perf(db): optimize feature #173
