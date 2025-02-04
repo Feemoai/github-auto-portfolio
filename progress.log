@@ -73787,3 +73787,4 @@
 2025-02-01 15:48:00 +0700 - fix(core): add feature #397
 2025-02-03 12:18:00 +0700 - perf(ui): optimize feature #172
 2025-02-04 15:58:00 +0700 - fix(core): remove feature #250
+2025-02-04 15:27:00 +0700 - refactor(ui): optimize feature #250
