@@ -71732,3 +71732,5 @@
 2025-02-01 9:20:00 +0700 - chore(ui): improve feature #196
 2025-02-03 14:38:00 +0700 - test(api): add feature #399
 2025-02-03 11:52:00 +0700 - feat(auth): improve feature #399
+2025-02-04 14:3:00 +0700 - chore(db): handle feature #128
+2025-02-04 12:39:00 +0700 - test(core): optimize feature #128
