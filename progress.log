@@ -76436,3 +76436,5 @@
 2025-02-01 15:53:00 +0700 - fix(api): update feature #194
 2025-02-01 14:21:00 +0700 - chore(api): improve feature #194
 2025-02-03 16:29:00 +0700 - docs(db): remove feature #164
+2025-02-04 13:11:00 +0700 - fix(auth): remove feature #400
+2025-02-04 15:5:00 +0700 - docs(api): improve feature #400
