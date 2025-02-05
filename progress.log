@@ -73213,3 +73213,4 @@
 2025-02-03 11:18:00 +0700 - docs(api): update feature #382
 2025-02-04 9:26:00 +0700 - test(db): improve feature #288
 2025-02-05 10:44:00 +0700 - docs(config): remove feature #147
+2025-02-05 11:41:00 +0700 - fix(core): handle feature #147
