@@ -69865,3 +69865,5 @@
 2025-02-01 14:12:00 +0700 - test(core): add feature #385
 2025-02-03 16:45:00 +0700 - fix(config): handle feature #496
 2025-02-04 15:40:00 +0700 - fix(config): update feature #275
+2025-02-05 13:35:00 +0700 - docs(db): handle feature #415
+2025-02-05 12:50:00 +0700 - test(auth): remove feature #415
