@@ -69637,3 +69637,5 @@
 2025-02-03 16:35:00 +0700 - feat(ui): improve feature #352
 2025-02-04 13:48:00 +0700 - test(config): improve feature #320
 2025-02-04 13:26:00 +0700 - feat(auth): update feature #320
+2025-02-05 9:5:00 +0700 - test(auth): optimize feature #146
+2025-02-05 13:54:00 +0700 - feat(config): remove feature #146
