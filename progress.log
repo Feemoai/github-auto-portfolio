@@ -71492,3 +71492,5 @@
 2025-02-03 15:19:00 +0700 - test(ui): add feature #443
 2025-02-04 9:52:00 +0700 - perf(api): remove feature #471
 2025-02-04 14:36:00 +0700 - perf(auth): remove feature #471
+2025-02-05 16:56:00 +0700 - chore(core): add feature #240
+2025-02-05 12:9:00 +0700 - fix(db): optimize feature #240
