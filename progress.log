@@ -70905,3 +70905,5 @@
 2025-02-01 14:18:00 +0700 - perf(db): add feature #158
 2025-02-03 13:56:00 +0700 - chore(config): handle feature #362
 2025-02-04 10:45:00 +0700 - perf(config): handle feature #345
+2025-02-05 15:8:00 +0700 - feat(core): remove feature #407
+2025-02-05 15:6:00 +0700 - feat(ui): handle feature #407
