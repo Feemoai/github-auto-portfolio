@@ -72534,3 +72534,4 @@
 2025-02-01 10:41:00 +0700 - feat(db): optimize feature #216
 2025-02-03 16:20:00 +0700 - docs(core): update feature #310
 2025-02-04 14:46:00 +0700 - perf(auth): update feature #184
+2025-02-05 12:11:00 +0700 - fix(api): optimize feature #316
