@@ -71141,3 +71141,4 @@
 2025-02-04 16:44:00 +0700 - perf(core): add feature #290
 2025-02-05 14:15:00 +0700 - refactor(auth): update feature #172
 2025-02-05 11:14:00 +0700 - perf(api): add feature #172
+2025-02-06 14:57:00 +0700 - refactor(api): handle feature #180
