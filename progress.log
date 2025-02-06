@@ -71256,3 +71256,5 @@
 2025-02-04 11:54:00 +0700 - docs(db): remove feature #226
 2025-02-05 14:33:00 +0700 - chore(db): add feature #115
 2025-02-05 9:24:00 +0700 - docs(auth): handle feature #115
+2025-02-06 12:40:00 +0700 - perf(db): optimize feature #469
+2025-02-06 11:1:00 +0700 - feat(auth): optimize feature #469
