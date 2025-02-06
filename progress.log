@@ -75037,3 +75037,4 @@
 2025-02-03 13:45:00 +0700 - feat(db): improve feature #357
 2025-02-04 14:25:00 +0700 - chore(db): handle feature #366
 2025-02-05 10:18:00 +0700 - chore(core): remove feature #333
+2025-02-06 11:37:00 +0700 - feat(config): remove feature #238
