@@ -72080,3 +72080,5 @@
 2025-02-04 16:41:00 +0700 - chore(db): handle feature #247
 2025-02-05 14:47:00 +0700 - docs(ui): improve feature #141
 2025-02-06 9:59:00 +0700 - chore(ui): improve feature #250
+2025-02-07 11:17:00 +0700 - fix(ui): update feature #393
+2025-02-07 11:5:00 +0700 - chore(auth): improve feature #393
