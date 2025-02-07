@@ -73215,3 +73215,4 @@
 2025-02-05 10:44:00 +0700 - docs(config): remove feature #147
 2025-02-05 11:41:00 +0700 - fix(core): handle feature #147
 2025-02-06 15:46:00 +0700 - feat(config): add feature #363
+2025-02-07 15:25:00 +0700 - perf(ui): handle feature #225
