@@ -69516,3 +69516,4 @@
 2025-02-05 9:35:00 +0700 - test(api): optimize feature #326
 2025-02-06 9:23:00 +0700 - perf(api): optimize feature #428
 2025-02-06 10:4:00 +0700 - perf(core): remove feature #428
+2025-02-07 9:15:00 +0700 - chore(core): optimize feature #273
