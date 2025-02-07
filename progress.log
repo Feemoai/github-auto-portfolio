@@ -71850,3 +71850,5 @@
 2025-02-05 10:21:00 +0700 - test(api): improve feature #392
 2025-02-05 10:45:00 +0700 - feat(ui): update feature #392
 2025-02-06 12:4:00 +0700 - fix(db): remove feature #313
+2025-02-07 16:40:00 +0700 - chore(db): remove feature #380
+2025-02-07 14:48:00 +0700 - perf(config): handle feature #380
