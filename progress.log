@@ -72987,3 +72987,5 @@
 2025-02-05 15:47:00 +0700 - feat(api): remove feature #342
 2025-02-06 15:57:00 +0700 - docs(ui): remove feature #419
 2025-02-07 14:19:00 +0700 - test(config): add feature #365
+2025-02-08 9:59:00 +0700 - fix(core): add feature #471
+2025-02-08 14:25:00 +0700 - fix(config): update feature #471
