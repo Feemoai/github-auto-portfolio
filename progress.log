@@ -69757,3 +69757,4 @@
 2025-02-06 13:26:00 +0700 - perf(ui): remove feature #146
 2025-02-06 11:12:00 +0700 - perf(config): remove feature #146
 2025-02-07 16:46:00 +0700 - docs(api): add feature #214
+2025-02-08 13:50:00 +0700 - refactor(core): optimize feature #474
