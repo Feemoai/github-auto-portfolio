@@ -72427,3 +72427,4 @@
 2025-02-06 9:52:00 +0700 - perf(core): remove feature #110
 2025-02-07 12:5:00 +0700 - docs(ui): optimize feature #230
 2025-02-07 16:47:00 +0700 - test(core): handle feature #230
+2025-02-08 15:56:00 +0700 - refactor(core): handle feature #196
