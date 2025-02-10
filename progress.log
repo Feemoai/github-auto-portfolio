@@ -71619,3 +71619,4 @@
 2025-02-07 11:5:00 +0700 - chore(api): add feature #371
 2025-02-08 14:26:00 +0700 - test(ui): add feature #345
 2025-02-08 9:55:00 +0700 - test(db): improve feature #345
+2025-02-10 13:45:00 +0700 - fix(db): handle feature #202
