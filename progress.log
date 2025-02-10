@@ -71382,3 +71382,4 @@
 2025-02-07 15:40:00 +0700 - feat(auth): improve feature #292
 2025-02-08 12:10:00 +0700 - fix(db): optimize feature #219
 2025-02-10 11:30:00 +0700 - feat(config): remove feature #364
+2025-02-10 11:45:00 +0700 - perf(core): handle feature #364
