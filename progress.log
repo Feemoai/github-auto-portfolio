@@ -71970,3 +71970,4 @@
 2025-02-08 9:6:00 +0700 - fix(ui): add feature #457
 2025-02-08 13:25:00 +0700 - docs(config): optimize feature #457
 2025-02-10 11:18:00 +0700 - feat(ui): remove feature #489
+2025-02-10 10:58:00 +0700 - test(api): handle feature #489
