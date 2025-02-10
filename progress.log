@@ -74245,3 +74245,4 @@
 2025-02-06 13:52:00 +0700 - perf(core): improve feature #486
 2025-02-07 14:41:00 +0700 - perf(config): improve feature #313
 2025-02-08 13:47:00 +0700 - feat(auth): remove feature #133
+2025-02-10 13:1:00 +0700 - refactor(config): optimize feature #349
