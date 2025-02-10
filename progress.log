@@ -69400,3 +69400,4 @@
 2025-02-07 12:4:00 +0700 - docs(auth): improve feature #320
 2025-02-08 10:50:00 +0700 - fix(ui): add feature #115
 2025-02-08 15:2:00 +0700 - docs(api): remove feature #115
+2025-02-10 13:3:00 +0700 - test(core): handle feature #469
