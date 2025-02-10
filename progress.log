@@ -70913,3 +70913,4 @@
 2025-02-08 13:51:00 +0700 - perf(auth): optimize feature #317
 2025-02-08 12:18:00 +0700 - test(core): update feature #317
 2025-02-10 16:7:00 +0700 - chore(config): optimize feature #374
+2025-02-10 10:39:00 +0700 - fix(db): add feature #374
