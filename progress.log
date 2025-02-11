@@ -74586,3 +74586,4 @@
 2025-02-08 12:44:00 +0700 - feat(auth): handle feature #256
 2025-02-08 11:16:00 +0700 - refactor(auth): update feature #256
 2025-02-10 9:29:00 +0700 - feat(core): add feature #377
+2025-02-11 15:52:00 +0700 - chore(core): improve feature #295
