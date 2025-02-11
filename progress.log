@@ -70329,3 +70329,5 @@
 2025-02-08 16:1:00 +0700 - test(auth): add feature #461
 2025-02-08 15:42:00 +0700 - chore(core): handle feature #461
 2025-02-10 14:52:00 +0700 - chore(ui): handle feature #190
+2025-02-11 15:42:00 +0700 - fix(auth): optimize feature #327
+2025-02-11 10:32:00 +0700 - perf(api): remove feature #327
