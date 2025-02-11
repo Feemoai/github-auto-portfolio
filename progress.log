@@ -75627,3 +75627,5 @@
 2025-02-08 9:9:00 +0700 - docs(config): improve feature #247
 2025-02-10 12:38:00 +0700 - refactor(ui): handle feature #394
 2025-02-10 14:18:00 +0700 - fix(config): update feature #394
+2025-02-11 9:35:00 +0700 - test(core): add feature #186
+2025-02-11 10:52:00 +0700 - refactor(ui): optimize feature #186
