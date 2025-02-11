@@ -72764,3 +72764,4 @@
 2025-02-08 14:54:00 +0700 - chore(config): update feature #405
 2025-02-10 12:11:00 +0700 - test(api): add feature #338
 2025-02-10 12:49:00 +0700 - docs(core): remove feature #338
+2025-02-11 13:5:00 +0700 - fix(auth): remove feature #184
