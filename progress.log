@@ -69987,3 +69987,4 @@
 2025-02-08 9:19:00 +0700 - docs(ui): handle feature #382
 2025-02-08 13:1:00 +0700 - feat(core): add feature #382
 2025-02-10 12:5:00 +0700 - perf(db): improve feature #158
+2025-02-11 10:35:00 +0700 - chore(db): remove feature #195
