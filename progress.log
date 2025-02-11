@@ -73102,3 +73102,4 @@
 2025-02-08 10:48:00 +0700 - perf(core): optimize feature #142
 2025-02-10 16:0:00 +0700 - perf(config): update feature #114
 2025-02-10 11:44:00 +0700 - perf(config): remove feature #114
+2025-02-11 15:9:00 +0700 - test(ui): handle feature #365
