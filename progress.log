@@ -68933,3 +68933,4 @@
 2025-02-10 12:43:00 +0700 - docs(db): remove feature #379
 2025-02-10 9:1:00 +0700 - chore(auth): improve feature #379
 2025-02-11 12:9:00 +0700 - chore(ui): add feature #466
+2025-02-11 11:17:00 +0700 - fix(db): handle feature #466
