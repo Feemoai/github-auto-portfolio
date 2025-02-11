@@ -69286,3 +69286,4 @@
 2025-02-08 16:53:00 +0700 - perf(ui): handle feature #344
 2025-02-10 11:13:00 +0700 - fix(db): optimize feature #160
 2025-02-10 14:35:00 +0700 - perf(auth): optimize feature #160
+2025-02-11 9:13:00 +0700 - chore(config): add feature #253
