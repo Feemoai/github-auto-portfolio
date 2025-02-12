@@ -69990,3 +69990,4 @@
 2025-02-11 10:35:00 +0700 - chore(db): remove feature #195
 2025-02-11 9:50:00 +0700 - chore(api): handle feature #195
 2025-02-12 12:12:00 +0700 - fix(core): optimize feature #249
+2025-02-12 13:22:00 +0700 - perf(core): optimize feature #249
