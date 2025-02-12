@@ -74026,3 +74026,4 @@
 2025-02-08 9:15:00 +0700 - docs(config): optimize feature #319
 2025-02-10 16:20:00 +0700 - test(api): remove feature #400
 2025-02-11 11:54:00 +0700 - fix(db): add feature #355
+2025-02-12 12:28:00 +0700 - test(ui): handle feature #187
