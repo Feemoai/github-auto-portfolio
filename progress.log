@@ -76330,3 +76330,4 @@
 2025-02-08 10:9:00 +0700 - test(core): handle feature #304
 2025-02-10 13:39:00 +0700 - fix(api): remove feature #100
 2025-02-11 12:8:00 +0700 - perf(auth): optimize feature #433
+2025-02-12 15:44:00 +0700 - feat(ui): handle feature #295
