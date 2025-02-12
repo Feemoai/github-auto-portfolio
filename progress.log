@@ -68704,3 +68704,4 @@
 2025-02-10 16:7:00 +0700 - fix(ui): remove feature #226
 2025-02-11 14:32:00 +0700 - feat(auth): update feature #386
 2025-02-11 11:40:00 +0700 - feat(core): handle feature #386
+2025-02-12 9:39:00 +0700 - perf(ui): update feature #213
