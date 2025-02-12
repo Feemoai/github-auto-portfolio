@@ -69171,3 +69171,5 @@
 2025-02-10 11:17:00 +0700 - feat(ui): optimize feature #377
 2025-02-10 10:43:00 +0700 - test(ui): add feature #377
 2025-02-11 15:45:00 +0700 - docs(core): handle feature #353
+2025-02-12 11:38:00 +0700 - perf(ui): optimize feature #351
+2025-02-12 13:30:00 +0700 - test(api): update feature #351
