@@ -75977,3 +75977,5 @@
 2025-02-10 12:1:00 +0700 - chore(config): remove feature #293
 2025-02-11 9:43:00 +0700 - chore(ui): add feature #226
 2025-02-11 9:0:00 +0700 - fix(ui): handle feature #226
+2025-02-12 16:13:00 +0700 - perf(ui): add feature #485
+2025-02-12 10:23:00 +0700 - test(db): optimize feature #485
