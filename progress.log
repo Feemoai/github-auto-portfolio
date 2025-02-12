@@ -72203,3 +72203,5 @@
 2025-02-10 12:21:00 +0700 - test(core): update feature #497
 2025-02-11 14:21:00 +0700 - refactor(db): remove feature #412
 2025-02-11 10:52:00 +0700 - docs(db): remove feature #412
+2025-02-12 14:13:00 +0700 - chore(auth): handle feature #457
+2025-02-12 12:55:00 +0700 - fix(db): handle feature #457
