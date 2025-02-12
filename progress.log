@@ -69402,3 +69402,4 @@
 2025-02-08 15:2:00 +0700 - docs(api): remove feature #115
 2025-02-10 13:3:00 +0700 - test(core): handle feature #469
 2025-02-11 13:12:00 +0700 - test(db): optimize feature #443
+2025-02-12 13:14:00 +0700 - chore(core): add feature #252
