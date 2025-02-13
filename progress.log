@@ -71746,3 +71746,4 @@
 2025-02-11 15:59:00 +0700 - fix(db): handle feature #460
 2025-02-12 12:6:00 +0700 - chore(ui): improve feature #482
 2025-02-13 15:55:00 +0700 - refactor(api): update feature #146
+2025-02-13 13:58:00 +0700 - chore(core): handle feature #146
