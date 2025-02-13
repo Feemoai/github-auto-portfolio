@@ -70676,3 +70676,4 @@
 2025-02-12 16:52:00 +0700 - feat(api): update feature #241
 2025-02-12 12:42:00 +0700 - docs(core): handle feature #241
 2025-02-13 13:32:00 +0700 - test(api): optimize feature #427
+2025-02-13 9:24:00 +0700 - perf(core): optimize feature #427
