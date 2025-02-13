@@ -70560,3 +70560,5 @@
 2025-02-10 9:27:00 +0700 - refactor(core): update feature #219
 2025-02-11 9:24:00 +0700 - perf(ui): improve feature #465
 2025-02-12 12:18:00 +0700 - refactor(db): optimize feature #315
+2025-02-13 9:55:00 +0700 - feat(api): optimize feature #193
+2025-02-13 11:56:00 +0700 - fix(db): optimize feature #193
