@@ -73916,3 +73916,4 @@
 2025-02-11 16:14:00 +0700 - feat(api): optimize feature #476
 2025-02-11 9:2:00 +0700 - test(db): optimize feature #476
 2025-02-12 13:27:00 +0700 - fix(ui): improve feature #420
+2025-02-13 12:22:00 +0700 - fix(ui): handle feature #131
