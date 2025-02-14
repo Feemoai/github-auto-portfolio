@@ -75980,3 +75980,5 @@
 2025-02-12 16:13:00 +0700 - perf(ui): add feature #485
 2025-02-12 10:23:00 +0700 - test(db): optimize feature #485
 2025-02-13 11:39:00 +0700 - fix(config): remove feature #189
+2025-02-14 10:32:00 +0700 - refactor(ui): update feature #245
+2025-02-14 14:32:00 +0700 - fix(core): improve feature #245
