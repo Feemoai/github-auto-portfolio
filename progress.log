@@ -75632,3 +75632,4 @@
 2025-02-12 12:32:00 +0700 - chore(ui): handle feature #212
 2025-02-12 10:55:00 +0700 - docs(db): optimize feature #212
 2025-02-13 13:57:00 +0700 - feat(ui): handle feature #337
+2025-02-14 16:33:00 +0700 - test(auth): handle feature #410
