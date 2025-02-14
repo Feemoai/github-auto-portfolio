@@ -76332,3 +76332,4 @@
 2025-02-11 12:8:00 +0700 - perf(auth): optimize feature #433
 2025-02-12 15:44:00 +0700 - feat(ui): handle feature #295
 2025-02-13 16:56:00 +0700 - feat(db): remove feature #412
+2025-02-14 11:20:00 +0700 - chore(api): remove feature #142
