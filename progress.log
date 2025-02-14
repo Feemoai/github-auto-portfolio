@@ -68824,3 +68824,5 @@
 2025-02-12 14:58:00 +0700 - feat(api): optimize feature #321
 2025-02-12 12:26:00 +0700 - chore(ui): optimize feature #321
 2025-02-13 9:44:00 +0700 - chore(core): add feature #125
+2025-02-14 13:3:00 +0700 - feat(ui): remove feature #482
+2025-02-14 15:23:00 +0700 - test(ui): add feature #482
