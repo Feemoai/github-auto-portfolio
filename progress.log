@@ -74366,3 +74366,4 @@
 2025-02-12 9:40:00 +0700 - refactor(ui): update feature #222
 2025-02-12 11:34:00 +0700 - chore(api): optimize feature #222
 2025-02-13 15:58:00 +0700 - test(api): optimize feature #401
+2025-02-14 14:27:00 +0700 - perf(ui): handle feature #217
