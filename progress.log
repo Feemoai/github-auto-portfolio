@@ -70113,3 +70113,4 @@
 2025-02-13 14:46:00 +0700 - feat(ui): handle feature #293
 2025-02-14 13:55:00 +0700 - perf(auth): remove feature #386
 2025-02-14 16:55:00 +0700 - feat(config): optimize feature #386
+2025-02-15 9:28:00 +0700 - test(ui): add feature #161
