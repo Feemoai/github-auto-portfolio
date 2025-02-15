@@ -74030,3 +74030,5 @@
 2025-02-13 11:48:00 +0700 - fix(ui): optimize feature #304
 2025-02-14 10:31:00 +0700 - chore(db): handle feature #194
 2025-02-14 15:1:00 +0700 - perf(ui): improve feature #194
+2025-02-15 11:26:00 +0700 - chore(ui): add feature #318
+2025-02-15 14:13:00 +0700 - perf(api): optimize feature #318
