@@ -74367,3 +74367,5 @@
 2025-02-12 11:34:00 +0700 - chore(api): optimize feature #222
 2025-02-13 15:58:00 +0700 - test(api): optimize feature #401
 2025-02-14 14:27:00 +0700 - perf(ui): handle feature #217
+2025-02-15 15:48:00 +0700 - refactor(api): remove feature #484
+2025-02-15 9:43:00 +0700 - refactor(db): handle feature #484
