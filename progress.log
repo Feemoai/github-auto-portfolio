@@ -75863,3 +75863,4 @@
 2025-02-13 15:33:00 +0700 - refactor(api): improve feature #168
 2025-02-14 10:16:00 +0700 - chore(db): update feature #472
 2025-02-14 13:58:00 +0700 - chore(db): remove feature #472
+2025-02-15 12:8:00 +0700 - fix(core): optimize feature #256
