@@ -69994,3 +69994,5 @@
 2025-02-13 12:46:00 +0700 - test(core): remove feature #146
 2025-02-14 9:39:00 +0700 - fix(db): remove feature #384
 2025-02-14 13:42:00 +0700 - feat(auth): update feature #384
+2025-02-15 12:48:00 +0700 - feat(db): handle feature #227
+2025-02-15 16:31:00 +0700 - feat(ui): add feature #227
