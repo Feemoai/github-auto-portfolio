@@ -73229,3 +73229,5 @@
 2025-02-13 9:27:00 +0700 - chore(api): improve feature #421
 2025-02-14 15:47:00 +0700 - refactor(core): remove feature #350
 2025-02-14 11:58:00 +0700 - refactor(config): optimize feature #350
+2025-02-15 10:30:00 +0700 - feat(ui): handle feature #161
+2025-02-15 14:55:00 +0700 - docs(core): remove feature #161
