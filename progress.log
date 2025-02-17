@@ -72438,3 +72438,5 @@
 2025-02-14 13:1:00 +0700 - chore(auth): improve feature #352
 2025-02-14 13:27:00 +0700 - fix(db): remove feature #352
 2025-02-15 12:4:00 +0700 - test(auth): add feature #150
+2025-02-17 11:17:00 +0700 - perf(config): remove feature #494
+2025-02-17 14:41:00 +0700 - fix(ui): optimize feature #494
