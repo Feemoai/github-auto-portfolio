@@ -75636,3 +75636,4 @@
 2025-02-14 16:2:00 +0700 - perf(core): update feature #410
 2025-02-15 13:56:00 +0700 - feat(db): handle feature #147
 2025-02-15 12:50:00 +0700 - fix(db): add feature #147
+2025-02-17 13:56:00 +0700 - fix(db): remove feature #376
