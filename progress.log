@@ -75986,3 +75986,4 @@
 2025-02-15 11:9:00 +0700 - docs(config): remove feature #349
 2025-02-17 15:21:00 +0700 - fix(api): add feature #137
 2025-02-17 12:50:00 +0700 - perf(core): update feature #137
+2025-02-18 12:3:00 +0700 - test(config): optimize feature #262
