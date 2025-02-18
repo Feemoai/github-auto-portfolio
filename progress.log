@@ -68712,3 +68712,4 @@
 2025-02-15 16:14:00 +0700 - feat(api): optimize feature #178
 2025-02-17 15:9:00 +0700 - docs(config): handle feature #410
 2025-02-17 10:0:00 +0700 - chore(config): add feature #410
+2025-02-18 13:39:00 +0700 - perf(core): add feature #269
