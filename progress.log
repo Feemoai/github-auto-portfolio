@@ -73232,3 +73232,5 @@
 2025-02-15 10:30:00 +0700 - feat(ui): handle feature #161
 2025-02-15 14:55:00 +0700 - docs(core): remove feature #161
 2025-02-17 11:45:00 +0700 - refactor(core): handle feature #138
+2025-02-18 15:55:00 +0700 - chore(auth): optimize feature #208
+2025-02-18 9:19:00 +0700 - feat(config): update feature #208
