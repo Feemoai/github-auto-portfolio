@@ -68942,3 +68942,4 @@
 2025-02-17 10:31:00 +0700 - docs(core): update feature #260
 2025-02-18 13:22:00 +0700 - test(db): improve feature #285
 2025-02-18 9:14:00 +0700 - test(api): remove feature #285
+2025-02-19 11:58:00 +0700 - feat(auth): handle feature #186
