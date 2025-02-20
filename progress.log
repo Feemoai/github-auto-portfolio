@@ -69659,3 +69659,4 @@
 2025-02-18 14:7:00 +0700 - test(db): update feature #405
 2025-02-19 15:2:00 +0700 - perf(api): optimize feature #336
 2025-02-19 9:40:00 +0700 - perf(core): optimize feature #336
+2025-02-20 11:47:00 +0700 - docs(config): add feature #413
