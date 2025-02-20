@@ -72215,3 +72215,4 @@
 2025-02-18 12:30:00 +0700 - perf(auth): remove feature #358
 2025-02-19 10:26:00 +0700 - feat(core): handle feature #394
 2025-02-19 12:59:00 +0700 - docs(db): optimize feature #394
+2025-02-20 9:57:00 +0700 - test(auth): improve feature #216
