@@ -72663,3 +72663,4 @@
 2025-02-18 13:38:00 +0700 - chore(api): add feature #239
 2025-02-18 16:53:00 +0700 - chore(ui): remove feature #239
 2025-02-19 10:13:00 +0700 - perf(api): optimize feature #138
+2025-02-20 16:29:00 +0700 - refactor(db): optimize feature #318
