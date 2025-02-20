@@ -70455,3 +70455,4 @@
 2025-02-18 13:22:00 +0700 - fix(ui): add feature #292
 2025-02-19 12:13:00 +0700 - fix(auth): update feature #268
 2025-02-19 9:10:00 +0700 - fix(api): optimize feature #268
+2025-02-20 12:38:00 +0700 - perf(core): remove feature #256
