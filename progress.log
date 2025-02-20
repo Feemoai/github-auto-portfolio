@@ -75989,3 +75989,4 @@
 2025-02-18 12:3:00 +0700 - test(config): optimize feature #262
 2025-02-18 11:48:00 +0700 - perf(ui): handle feature #262
 2025-02-19 15:53:00 +0700 - feat(auth): remove feature #373
+2025-02-20 12:36:00 +0700 - chore(config): handle feature #460
