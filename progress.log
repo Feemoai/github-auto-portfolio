@@ -71868,3 +71868,4 @@
 2025-02-18 16:19:00 +0700 - feat(config): optimize feature #327
 2025-02-19 15:46:00 +0700 - perf(config): add feature #235
 2025-02-19 9:2:00 +0700 - docs(api): handle feature #235
+2025-02-20 13:57:00 +0700 - perf(core): remove feature #428
