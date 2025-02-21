@@ -71275,3 +71275,4 @@
 2025-02-19 10:29:00 +0700 - refactor(auth): add feature #204
 2025-02-20 14:6:00 +0700 - fix(auth): add feature #392
 2025-02-20 15:27:00 +0700 - refactor(ui): add feature #392
+2025-02-21 16:11:00 +0700 - feat(config): handle feature #341
