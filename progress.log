@@ -76227,3 +76227,4 @@
 2025-02-19 10:56:00 +0700 - perf(config): update feature #396
 2025-02-19 11:54:00 +0700 - docs(ui): handle feature #396
 2025-02-20 13:37:00 +0700 - refactor(db): add feature #403
+2025-02-21 10:8:00 +0700 - refactor(api): remove feature #193
