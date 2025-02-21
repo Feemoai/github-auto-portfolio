@@ -73118,3 +73118,5 @@
 2025-02-19 13:27:00 +0700 - test(config): update feature #303
 2025-02-19 12:18:00 +0700 - docs(auth): update feature #303
 2025-02-20 11:54:00 +0700 - refactor(ui): add feature #187
+2025-02-21 12:35:00 +0700 - fix(config): improve feature #205
+2025-02-21 13:47:00 +0700 - feat(ui): optimize feature #205
