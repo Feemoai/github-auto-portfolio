@@ -75992,3 +75992,5 @@
 2025-02-20 12:36:00 +0700 - chore(config): handle feature #460
 2025-02-21 10:9:00 +0700 - test(db): optimize feature #109
 2025-02-21 12:24:00 +0700 - perf(api): handle feature #109
+2025-02-22 9:23:00 +0700 - perf(core): update feature #224
+2025-02-22 11:58:00 +0700 - chore(api): optimize feature #224
