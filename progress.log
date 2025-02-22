@@ -72889,3 +72889,4 @@
 2025-02-20 11:6:00 +0700 - test(db): improve feature #285
 2025-02-21 9:41:00 +0700 - docs(core): remove feature #187
 2025-02-21 13:0:00 +0700 - perf(db): handle feature #187
+2025-02-22 11:50:00 +0700 - fix(auth): handle feature #436
