@@ -69415,3 +69415,4 @@
 2025-02-20 10:47:00 +0700 - fix(ui): optimize feature #277
 2025-02-21 11:35:00 +0700 - perf(ui): improve feature #443
 2025-02-21 14:55:00 +0700 - feat(config): add feature #443
+2025-02-22 13:11:00 +0700 - refactor(core): remove feature #282
