@@ -72781,3 +72781,4 @@
 2025-02-22 13:44:00 +0700 - test(ui): handle feature #156
 2025-02-22 13:6:00 +0700 - docs(auth): remove feature #156
 2025-02-24 16:52:00 +0700 - fix(config): handle feature #467
+2025-02-24 11:19:00 +0700 - feat(core): remove feature #467
