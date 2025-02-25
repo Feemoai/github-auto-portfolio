@@ -74836,3 +74836,4 @@
 2025-02-24 13:42:00 +0700 - perf(core): improve feature #342
 2025-02-24 15:21:00 +0700 - fix(ui): handle feature #342
 2025-02-25 13:8:00 +0700 - perf(auth): optimize feature #247
+2025-02-25 12:9:00 +0700 - test(api): remove feature #247
