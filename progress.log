@@ -74719,3 +74719,4 @@
 2025-02-22 12:29:00 +0700 - test(config): improve feature #388
 2025-02-22 9:52:00 +0700 - chore(auth): improve feature #388
 2025-02-24 12:44:00 +0700 - chore(core): handle feature #373
+2025-02-25 9:42:00 +0700 - fix(ui): add feature #320
