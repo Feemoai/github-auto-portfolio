@@ -71402,3 +71402,4 @@
 2025-02-22 14:46:00 +0700 - feat(ui): handle feature #293
 2025-02-24 10:8:00 +0700 - refactor(ui): update feature #295
 2025-02-25 11:17:00 +0700 - feat(ui): remove feature #403
+2025-02-26 14:32:00 +0700 - perf(config): handle feature #373
