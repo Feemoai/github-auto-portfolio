@@ -75759,3 +75759,4 @@
 2025-02-22 13:56:00 +0700 - refactor(ui): improve feature #443
 2025-02-24 13:15:00 +0700 - fix(core): add feature #341
 2025-02-25 9:22:00 +0700 - refactor(db): improve feature #206
+2025-02-26 12:55:00 +0700 - refactor(db): handle feature #444
