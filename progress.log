@@ -72560,3 +72560,5 @@
 2025-02-25 11:41:00 +0700 - feat(ui): update feature #230
 2025-02-26 11:54:00 +0700 - test(auth): add feature #280
 2025-02-26 14:52:00 +0700 - refactor(ui): add feature #280
+2025-02-27 10:29:00 +0700 - perf(config): handle feature #300
+2025-02-27 9:59:00 +0700 - feat(db): improve feature #300
