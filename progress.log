@@ -72105,3 +72105,4 @@
 2025-02-26 11:34:00 +0700 - perf(core): improve feature #311
 2025-02-26 14:33:00 +0700 - perf(ui): handle feature #311
 2025-02-27 13:8:00 +0700 - refactor(config): improve feature #438
+2025-02-28 10:22:00 +0700 - feat(ui): optimize feature #463
