@@ -74271,3 +74271,5 @@
 2025-02-26 10:32:00 +0700 - perf(api): update feature #382
 2025-02-27 11:59:00 +0700 - fix(core): update feature #206
 2025-02-27 14:56:00 +0700 - fix(db): add feature #206
+2025-02-28 10:30:00 +0700 - perf(ui): update feature #247
+2025-02-28 14:22:00 +0700 - test(db): handle feature #247
