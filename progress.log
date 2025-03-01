@@ -73355,3 +73355,4 @@
 2025-02-27 11:23:00 +0700 - feat(db): update feature #221
 2025-02-28 13:51:00 +0700 - fix(ui): remove feature #367
 2025-02-28 13:58:00 +0700 - perf(auth): remove feature #367
+2025-03-01 14:12:00 +0700 - test(core): remove feature #180
