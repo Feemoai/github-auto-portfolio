@@ -71994,3 +71994,4 @@
 2025-02-27 15:25:00 +0700 - test(config): remove feature #227
 2025-02-28 9:7:00 +0700 - fix(api): handle feature #176
 2025-02-28 13:50:00 +0700 - refactor(auth): optimize feature #176
+2025-03-01 16:19:00 +0700 - test(ui): remove feature #333
