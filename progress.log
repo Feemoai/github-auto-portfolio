@@ -76239,3 +76239,4 @@
 2025-02-28 10:57:00 +0700 - chore(core): optimize feature #362
 2025-02-28 9:7:00 +0700 - refactor(config): remove feature #362
 2025-03-01 15:34:00 +0700 - fix(auth): update feature #300
+2025-03-01 14:17:00 +0700 - refactor(auth): optimize feature #300
