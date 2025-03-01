@@ -69897,3 +69897,4 @@
 2025-02-27 13:34:00 +0700 - docs(core): update feature #457
 2025-02-28 14:54:00 +0700 - fix(ui): remove feature #263
 2025-02-28 14:10:00 +0700 - test(config): handle feature #263
+2025-03-01 9:46:00 +0700 - feat(ui): optimize feature #431
