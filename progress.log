@@ -72564,3 +72564,4 @@
 2025-02-27 9:59:00 +0700 - feat(db): improve feature #300
 2025-02-28 11:47:00 +0700 - docs(config): add feature #400
 2025-03-01 12:56:00 +0700 - fix(api): update feature #104
+2025-03-03 13:53:00 +0700 - fix(api): handle feature #345
