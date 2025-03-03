@@ -73356,3 +73356,4 @@
 2025-02-28 13:51:00 +0700 - fix(ui): remove feature #367
 2025-02-28 13:58:00 +0700 - perf(auth): remove feature #367
 2025-03-01 14:12:00 +0700 - test(core): remove feature #180
+2025-03-03 10:28:00 +0700 - feat(auth): handle feature #343
