@@ -74161,3 +74161,4 @@
 2025-02-28 14:29:00 +0700 - feat(db): update feature #208
 2025-03-01 15:32:00 +0700 - test(config): remove feature #271
 2025-03-01 9:4:00 +0700 - refactor(ui): optimize feature #271
+2025-03-03 9:26:00 +0700 - perf(ui): remove feature #247
