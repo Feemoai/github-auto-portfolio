@@ -73939,3 +73939,4 @@
 2025-03-01 11:33:00 +0700 - fix(auth): handle feature #419
 2025-03-01 12:26:00 +0700 - chore(config): optimize feature #419
 2025-03-03 14:29:00 +0700 - feat(core): improve feature #275
+2025-03-03 12:39:00 +0700 - feat(config): remove feature #275
