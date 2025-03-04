@@ -71408,3 +71408,4 @@
 2025-02-28 16:7:00 +0700 - feat(ui): optimize feature #314
 2025-03-01 15:57:00 +0700 - test(core): optimize feature #300
 2025-03-03 11:43:00 +0700 - docs(auth): add feature #330
+2025-03-04 11:36:00 +0700 - fix(config): handle feature #175
