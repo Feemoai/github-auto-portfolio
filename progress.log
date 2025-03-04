@@ -72566,3 +72566,4 @@
 2025-03-01 12:56:00 +0700 - fix(api): update feature #104
 2025-03-03 13:53:00 +0700 - fix(api): handle feature #345
 2025-03-04 11:35:00 +0700 - perf(core): optimize feature #137
+2025-03-04 10:1:00 +0700 - perf(ui): handle feature #137
