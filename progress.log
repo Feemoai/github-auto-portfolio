@@ -76004,3 +76004,4 @@
 2025-03-01 13:22:00 +0700 - fix(api): handle feature #130
 2025-03-03 12:23:00 +0700 - perf(db): update feature #387
 2025-03-04 11:17:00 +0700 - refactor(auth): optimize feature #387
+2025-03-05 12:36:00 +0700 - fix(ui): handle feature #394
