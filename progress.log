@@ -74730,3 +74730,4 @@
 2025-03-04 14:27:00 +0700 - chore(config): remove feature #276
 2025-03-04 14:59:00 +0700 - fix(api): optimize feature #276
 2025-03-05 10:42:00 +0700 - docs(db): update feature #474
+2025-03-05 11:7:00 +0700 - feat(core): handle feature #474
