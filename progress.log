@@ -71290,3 +71290,4 @@
 2025-03-03 12:43:00 +0700 - fix(auth): optimize feature #153
 2025-03-03 13:26:00 +0700 - docs(core): optimize feature #153
 2025-03-04 10:32:00 +0700 - test(core): add feature #475
+2025-03-05 12:2:00 +0700 - perf(api): handle feature #341
