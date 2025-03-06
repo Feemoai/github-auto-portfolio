@@ -72904,3 +72904,4 @@
 2025-03-04 13:55:00 +0700 - fix(auth): handle feature #286
 2025-03-05 11:55:00 +0700 - test(core): handle feature #134
 2025-03-05 15:6:00 +0700 - test(config): improve feature #134
+2025-03-06 14:16:00 +0700 - docs(config): add feature #421
