@@ -72230,3 +72230,5 @@
 2025-03-04 14:10:00 +0700 - docs(config): handle feature #324
 2025-03-04 15:25:00 +0700 - perf(db): improve feature #324
 2025-03-05 12:57:00 +0700 - fix(core): add feature #114
+2025-03-06 11:26:00 +0700 - chore(ui): optimize feature #485
+2025-03-06 12:41:00 +0700 - chore(api): remove feature #485
