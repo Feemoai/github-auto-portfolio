@@ -76477,3 +76477,4 @@
 2025-03-04 16:24:00 +0700 - docs(ui): update feature #106
 2025-03-05 16:39:00 +0700 - perf(db): handle feature #400
 2025-03-06 9:30:00 +0700 - docs(api): optimize feature #247
+2025-03-06 12:37:00 +0700 - feat(api): remove feature #247
