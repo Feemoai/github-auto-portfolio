@@ -75771,3 +75771,4 @@
 2025-03-04 12:12:00 +0700 - docs(ui): remove feature #241
 2025-03-04 13:8:00 +0700 - perf(auth): improve feature #241
 2025-03-05 12:12:00 +0700 - perf(config): update feature #475
+2025-03-06 9:38:00 +0700 - perf(core): handle feature #156
