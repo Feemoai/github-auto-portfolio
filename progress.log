@@ -74850,3 +74850,4 @@
 2025-03-06 11:20:00 +0700 - fix(core): improve feature #431
 2025-03-06 13:55:00 +0700 - test(db): optimize feature #431
 2025-03-07 11:45:00 +0700 - chore(config): optimize feature #250
+2025-03-07 16:50:00 +0700 - test(ui): add feature #250
