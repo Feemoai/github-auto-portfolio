@@ -71774,3 +71774,4 @@
 2025-03-06 13:37:00 +0700 - test(config): update feature #397
 2025-03-07 10:25:00 +0700 - test(db): add feature #498
 2025-03-07 15:11:00 +0700 - docs(core): update feature #498
+2025-03-08 12:33:00 +0700 - refactor(api): optimize feature #213
