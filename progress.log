@@ -73602,3 +73602,4 @@
 2025-03-06 16:6:00 +0700 - refactor(ui): improve feature #286
 2025-03-06 14:46:00 +0700 - fix(db): optimize feature #286
 2025-03-07 15:21:00 +0700 - test(db): handle feature #151
+2025-03-08 14:36:00 +0700 - perf(ui): optimize feature #172
