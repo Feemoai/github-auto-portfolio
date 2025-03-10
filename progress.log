@@ -73717,3 +73717,4 @@
 2025-03-07 14:59:00 +0700 - fix(core): optimize feature #245
 2025-03-08 14:0:00 +0700 - chore(db): remove feature #202
 2025-03-08 16:24:00 +0700 - chore(core): remove feature #202
+2025-03-10 14:38:00 +0700 - perf(ui): update feature #218
