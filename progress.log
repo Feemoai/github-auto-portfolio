@@ -72573,3 +72573,4 @@
 2025-03-07 15:39:00 +0700 - perf(core): optimize feature #493
 2025-03-08 13:10:00 +0700 - chore(db): improve feature #175
 2025-03-08 16:12:00 +0700 - docs(auth): handle feature #175
+2025-03-10 15:33:00 +0700 - perf(ui): update feature #303
