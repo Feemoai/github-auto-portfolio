@@ -75428,3 +75428,5 @@
 2025-03-08 13:42:00 +0700 - perf(config): handle feature #246
 2025-03-10 14:38:00 +0700 - perf(db): add feature #313
 2025-03-10 13:36:00 +0700 - test(ui): optimize feature #313
+2025-03-11 11:47:00 +0700 - docs(db): handle feature #162
+2025-03-11 9:25:00 +0700 - feat(core): remove feature #162
