@@ -69797,3 +69797,4 @@
 2025-03-10 11:47:00 +0700 - feat(config): handle feature #388
 2025-03-11 10:57:00 +0700 - feat(api): handle feature #251
 2025-03-11 9:34:00 +0700 - fix(api): add feature #251
+2025-03-12 10:58:00 +0700 - refactor(ui): remove feature #479
