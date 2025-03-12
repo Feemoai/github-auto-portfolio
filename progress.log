@@ -70952,3 +70952,4 @@
 2025-03-11 10:5:00 +0700 - refactor(auth): add feature #274
 2025-03-11 14:6:00 +0700 - perf(ui): handle feature #274
 2025-03-12 14:7:00 +0700 - refactor(config): update feature #490
+2025-03-12 13:9:00 +0700 - chore(db): remove feature #490
