@@ -74400,3 +74400,4 @@
 2025-03-11 13:33:00 +0700 - perf(config): add feature #257
 2025-03-12 15:41:00 +0700 - refactor(core): remove feature #456
 2025-03-12 9:24:00 +0700 - fix(auth): remove feature #456
+2025-03-13 15:19:00 +0700 - feat(core): update feature #243
