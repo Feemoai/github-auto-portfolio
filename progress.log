@@ -75086,3 +75086,5 @@
 2025-03-11 16:0:00 +0700 - fix(core): remove feature #118
 2025-03-12 14:45:00 +0700 - feat(db): optimize feature #140
 2025-03-13 15:43:00 +0700 - chore(ui): improve feature #146
+2025-03-14 14:56:00 +0700 - refactor(core): optimize feature #284
+2025-03-14 9:5:00 +0700 - test(db): remove feature #284
