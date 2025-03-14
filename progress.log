@@ -74968,3 +74968,5 @@
 2025-03-11 11:47:00 +0700 - chore(config): optimize feature #130
 2025-03-12 9:8:00 +0700 - docs(core): handle feature #169
 2025-03-13 13:16:00 +0700 - perf(core): update feature #199
+2025-03-14 14:57:00 +0700 - perf(ui): handle feature #148
+2025-03-14 16:51:00 +0700 - feat(config): handle feature #148
