@@ -71187,3 +71187,4 @@
 2025-03-12 14:46:00 +0700 - feat(ui): improve feature #492
 2025-03-13 16:22:00 +0700 - perf(api): remove feature #470
 2025-03-13 16:28:00 +0700 - feat(core): handle feature #470
+2025-03-14 9:4:00 +0700 - perf(ui): remove feature #402
