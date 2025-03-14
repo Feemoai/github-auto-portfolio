@@ -71304,3 +71304,4 @@
 2025-03-12 13:5:00 +0700 - fix(db): handle feature #199
 2025-03-13 13:40:00 +0700 - refactor(core): remove feature #404
 2025-03-13 13:29:00 +0700 - refactor(config): add feature #404
+2025-03-14 9:9:00 +0700 - docs(config): optimize feature #179
