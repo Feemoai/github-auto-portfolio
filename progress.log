@@ -71421,3 +71421,5 @@
 2025-03-12 10:4:00 +0700 - chore(core): handle feature #449
 2025-03-13 10:54:00 +0700 - docs(auth): optimize feature #451
 2025-03-13 11:50:00 +0700 - docs(db): handle feature #451
+2025-03-14 9:2:00 +0700 - test(core): add feature #349
+2025-03-14 10:9:00 +0700 - fix(auth): handle feature #349
