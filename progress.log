@@ -72804,3 +72804,4 @@
 2025-03-13 13:30:00 +0700 - test(auth): handle feature #494
 2025-03-13 12:51:00 +0700 - test(ui): improve feature #494
 2025-03-14 16:50:00 +0700 - fix(api): add feature #447
+2025-03-15 13:35:00 +0700 - fix(core): optimize feature #298
