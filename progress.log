@@ -72916,3 +72916,5 @@
 2025-03-13 12:47:00 +0700 - docs(config): optimize feature #288
 2025-03-14 13:54:00 +0700 - feat(config): optimize feature #133
 2025-03-14 10:59:00 +0700 - feat(ui): optimize feature #133
+2025-03-15 11:29:00 +0700 - fix(api): update feature #378
+2025-03-15 14:36:00 +0700 - chore(config): optimize feature #378
