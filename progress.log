@@ -76373,3 +76373,4 @@
 2025-03-13 13:8:00 +0700 - docs(core): handle feature #302
 2025-03-14 15:8:00 +0700 - docs(api): handle feature #489
 2025-03-14 9:14:00 +0700 - perf(config): optimize feature #489
+2025-03-15 16:20:00 +0700 - feat(config): add feature #431
