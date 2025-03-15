@@ -74745,3 +74745,4 @@
 2025-03-13 15:4:00 +0700 - perf(ui): add feature #315
 2025-03-14 13:50:00 +0700 - refactor(config): add feature #424
 2025-03-14 10:59:00 +0700 - refactor(core): add feature #424
+2025-03-15 13:21:00 +0700 - feat(auth): remove feature #140
