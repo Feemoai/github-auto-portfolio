@@ -69915,3 +69915,4 @@
 2025-03-14 10:37:00 +0700 - docs(db): remove feature #242
 2025-03-14 9:42:00 +0700 - fix(ui): add feature #242
 2025-03-15 10:16:00 +0700 - perf(ui): update feature #476
+2025-03-17 14:13:00 +0700 - chore(config): handle feature #337
