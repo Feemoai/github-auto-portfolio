@@ -73728,3 +73728,4 @@
 2025-03-15 10:19:00 +0700 - chore(ui): update feature #152
 2025-03-15 15:35:00 +0700 - test(api): update feature #152
 2025-03-17 16:30:00 +0700 - chore(config): optimize feature #410
+2025-03-18 14:21:00 +0700 - perf(config): handle feature #144
