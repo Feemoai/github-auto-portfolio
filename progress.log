@@ -74862,3 +74862,4 @@
 2025-03-14 10:25:00 +0700 - fix(core): remove feature #372
 2025-03-15 12:44:00 +0700 - test(core): add feature #284
 2025-03-17 14:9:00 +0700 - fix(api): remove feature #235
+2025-03-18 12:54:00 +0700 - test(ui): handle feature #443
