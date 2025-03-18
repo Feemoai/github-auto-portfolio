@@ -76259,3 +76259,5 @@
 2025-03-14 14:8:00 +0700 - feat(auth): handle feature #312
 2025-03-15 10:40:00 +0700 - feat(api): remove feature #419
 2025-03-17 12:56:00 +0700 - test(config): remove feature #273
+2025-03-18 13:52:00 +0700 - refactor(api): improve feature #340
+2025-03-18 10:28:00 +0700 - test(core): update feature #340
