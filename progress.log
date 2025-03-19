@@ -69100,3 +69100,4 @@
 2025-03-17 10:29:00 +0700 - feat(db): remove feature #420
 2025-03-18 16:9:00 +0700 - test(auth): optimize feature #251
 2025-03-18 10:25:00 +0700 - test(ui): improve feature #251
+2025-03-19 16:55:00 +0700 - fix(core): remove feature #424
