@@ -71081,3 +71081,4 @@
 2025-03-17 10:19:00 +0700 - chore(config): update feature #111
 2025-03-18 12:44:00 +0700 - refactor(config): optimize feature #150
 2025-03-19 11:19:00 +0700 - chore(api): handle feature #295
+2025-03-19 16:35:00 +0700 - fix(core): handle feature #295
