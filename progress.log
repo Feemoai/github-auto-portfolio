@@ -76022,3 +76022,4 @@
 2025-03-17 15:52:00 +0700 - fix(core): remove feature #401
 2025-03-17 15:57:00 +0700 - test(core): update feature #401
 2025-03-18 10:10:00 +0700 - refactor(config): add feature #178
+2025-03-19 14:29:00 +0700 - feat(config): optimize feature #305
