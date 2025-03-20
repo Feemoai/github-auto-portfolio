@@ -71788,3 +71788,4 @@
 2025-03-18 11:55:00 +0700 - docs(core): handle feature #404
 2025-03-19 16:57:00 +0700 - test(config): optimize feature #356
 2025-03-20 9:27:00 +0700 - test(ui): optimize feature #427
+2025-03-20 13:1:00 +0700 - refactor(config): handle feature #427
