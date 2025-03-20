@@ -70962,3 +70962,4 @@
 2025-03-18 11:40:00 +0700 - test(api): update feature #155
 2025-03-19 16:25:00 +0700 - fix(api): improve feature #379
 2025-03-19 16:11:00 +0700 - chore(api): handle feature #379
+2025-03-20 10:46:00 +0700 - perf(ui): remove feature #379
