@@ -74520,3 +74520,5 @@
 2025-03-17 11:33:00 +0700 - chore(config): handle feature #249
 2025-03-18 10:57:00 +0700 - feat(core): update feature #323
 2025-03-19 9:46:00 +0700 - feat(auth): handle feature #143
+2025-03-20 14:45:00 +0700 - test(ui): optimize feature #326
+2025-03-20 10:26:00 +0700 - chore(ui): improve feature #326
