@@ -74185,3 +74185,4 @@
 2025-03-19 12:11:00 +0700 - chore(ui): add feature #483
 2025-03-19 16:32:00 +0700 - perf(auth): handle feature #483
 2025-03-20 11:14:00 +0700 - refactor(config): update feature #196
+2025-03-21 14:54:00 +0700 - feat(config): add feature #390
