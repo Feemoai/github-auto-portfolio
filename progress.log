@@ -73733,3 +73733,4 @@
 2025-03-19 12:50:00 +0700 - refactor(api): remove feature #364
 2025-03-20 16:14:00 +0700 - perf(core): add feature #152
 2025-03-21 16:45:00 +0700 - refactor(ui): update feature #240
+2025-03-21 13:38:00 +0700 - fix(ui): handle feature #240
