@@ -71553,3 +71553,4 @@
 2025-03-19 9:43:00 +0700 - chore(db): update feature #286
 2025-03-19 12:11:00 +0700 - chore(auth): handle feature #286
 2025-03-20 9:38:00 +0700 - test(api): handle feature #495
+2025-03-21 12:54:00 +0700 - fix(api): optimize feature #153
