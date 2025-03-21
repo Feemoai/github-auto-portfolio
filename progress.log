@@ -72250,3 +72250,4 @@
 2025-03-19 15:38:00 +0700 - fix(api): update feature #213
 2025-03-20 12:58:00 +0700 - perf(db): handle feature #390
 2025-03-20 13:18:00 +0700 - fix(auth): improve feature #390
+2025-03-21 15:47:00 +0700 - fix(config): handle feature #350
