@@ -71555,3 +71555,4 @@
 2025-03-20 9:38:00 +0700 - test(api): handle feature #495
 2025-03-21 12:54:00 +0700 - fix(api): optimize feature #153
 2025-03-21 16:57:00 +0700 - chore(db): remove feature #153
+2025-03-22 13:30:00 +0700 - fix(api): handle feature #191
