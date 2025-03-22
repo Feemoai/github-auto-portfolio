@@ -73039,3 +73039,4 @@
 2025-03-21 10:42:00 +0700 - docs(core): handle feature #201
 2025-03-21 10:56:00 +0700 - chore(api): optimize feature #201
 2025-03-22 14:5:00 +0700 - feat(ui): improve feature #460
+2025-03-22 15:27:00 +0700 - perf(auth): handle feature #460
