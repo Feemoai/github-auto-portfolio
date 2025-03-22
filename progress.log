@@ -69577,3 +69577,4 @@
 2025-03-20 15:30:00 +0700 - chore(auth): handle feature #472
 2025-03-21 12:12:00 +0700 - perf(ui): handle feature #489
 2025-03-22 10:37:00 +0700 - fix(auth): optimize feature #326
+2025-03-22 9:43:00 +0700 - perf(core): add feature #326
