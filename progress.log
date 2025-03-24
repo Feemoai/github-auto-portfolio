@@ -75220,3 +75220,4 @@
 2025-03-21 11:45:00 +0700 - perf(core): optimize feature #356
 2025-03-22 15:49:00 +0700 - feat(core): add feature #447
 2025-03-22 9:23:00 +0700 - fix(ui): remove feature #447
+2025-03-24 10:47:00 +0700 - test(api): handle feature #120
