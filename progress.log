@@ -76030,3 +76030,4 @@
 2025-03-22 16:55:00 +0700 - docs(ui): improve feature #300
 2025-03-24 9:16:00 +0700 - chore(auth): improve feature #420
 2025-03-24 10:58:00 +0700 - perf(core): handle feature #420
+2025-03-25 10:0:00 +0700 - fix(db): optimize feature #411
