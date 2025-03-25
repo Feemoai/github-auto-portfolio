@@ -75221,3 +75221,4 @@
 2025-03-22 15:49:00 +0700 - feat(core): add feature #447
 2025-03-22 9:23:00 +0700 - fix(ui): remove feature #447
 2025-03-24 10:47:00 +0700 - test(api): handle feature #120
+2025-03-25 13:24:00 +0700 - feat(db): improve feature #412
