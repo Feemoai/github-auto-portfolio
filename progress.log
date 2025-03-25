@@ -72818,3 +72818,4 @@
 2025-03-22 11:39:00 +0700 - test(core): update feature #174
 2025-03-24 9:56:00 +0700 - fix(api): update feature #466
 2025-03-24 15:29:00 +0700 - perf(auth): add feature #466
+2025-03-25 9:59:00 +0700 - feat(ui): handle feature #305
