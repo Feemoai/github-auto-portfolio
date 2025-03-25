@@ -76386,3 +76386,4 @@
 2025-03-21 10:56:00 +0700 - chore(auth): update feature #240
 2025-03-22 13:40:00 +0700 - refactor(core): add feature #437
 2025-03-24 15:16:00 +0700 - docs(auth): remove feature #357
+2025-03-25 10:58:00 +0700 - fix(core): handle feature #377
