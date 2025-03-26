@@ -72930,3 +72930,5 @@
 2025-03-24 10:46:00 +0700 - chore(ui): add feature #469
 2025-03-25 16:52:00 +0700 - chore(core): remove feature #212
 2025-03-25 13:11:00 +0700 - perf(ui): handle feature #212
+2025-03-26 12:40:00 +0700 - chore(api): add feature #346
+2025-03-26 16:21:00 +0700 - fix(ui): handle feature #346
