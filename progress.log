@@ -73740,3 +73740,4 @@
 2025-03-25 12:46:00 +0700 - fix(db): optimize feature #372
 2025-03-25 12:44:00 +0700 - docs(core): update feature #372
 2025-03-26 14:46:00 +0700 - chore(auth): remove feature #415
+2025-03-26 16:11:00 +0700 - feat(db): optimize feature #415
