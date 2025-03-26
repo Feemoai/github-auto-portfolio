@@ -72706,3 +72706,4 @@
 2025-03-24 9:3:00 +0700 - test(db): handle feature #153
 2025-03-25 11:36:00 +0700 - refactor(config): remove feature #105
 2025-03-25 15:32:00 +0700 - refactor(core): handle feature #105
+2025-03-26 15:29:00 +0700 - chore(core): optimize feature #270
