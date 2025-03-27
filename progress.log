@@ -70386,3 +70386,4 @@
 2025-03-25 12:6:00 +0700 - feat(auth): update feature #264
 2025-03-26 12:3:00 +0700 - refactor(api): add feature #497
 2025-03-26 14:19:00 +0700 - refactor(auth): remove feature #497
+2025-03-27 12:51:00 +0700 - perf(core): handle feature #192
