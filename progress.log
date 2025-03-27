@@ -71323,3 +71323,4 @@
 2025-03-26 16:12:00 +0700 - fix(core): add feature #305
 2025-03-26 16:8:00 +0700 - feat(auth): remove feature #305
 2025-03-27 14:19:00 +0700 - chore(ui): remove feature #455
+2025-03-27 12:24:00 +0700 - fix(ui): optimize feature #455
