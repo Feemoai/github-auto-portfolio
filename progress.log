@@ -74640,3 +74640,4 @@
 2025-03-25 12:16:00 +0700 - test(ui): improve feature #427
 2025-03-26 16:51:00 +0700 - refactor(db): handle feature #204
 2025-03-26 10:11:00 +0700 - feat(db): improve feature #204
+2025-03-27 15:12:00 +0700 - fix(core): optimize feature #479
