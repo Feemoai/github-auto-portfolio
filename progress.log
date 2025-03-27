@@ -71797,3 +71797,4 @@
 2025-03-25 9:22:00 +0700 - feat(ui): improve feature #192
 2025-03-26 12:33:00 +0700 - perf(config): optimize feature #315
 2025-03-26 16:49:00 +0700 - test(db): handle feature #315
+2025-03-27 11:5:00 +0700 - chore(api): handle feature #115
