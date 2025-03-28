@@ -72257,3 +72257,4 @@
 2025-03-26 9:5:00 +0700 - refactor(db): add feature #413
 2025-03-27 12:41:00 +0700 - refactor(ui): remove feature #222
 2025-03-27 14:56:00 +0700 - refactor(ui): handle feature #222
+2025-03-28 16:19:00 +0700 - feat(auth): optimize feature #330
