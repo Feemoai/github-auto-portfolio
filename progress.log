@@ -68875,3 +68875,4 @@
 2025-03-25 13:0:00 +0700 - perf(ui): optimize feature #208
 2025-03-26 13:56:00 +0700 - docs(ui): remove feature #351
 2025-03-27 9:40:00 +0700 - feat(config): update feature #308
+2025-03-28 16:20:00 +0700 - fix(config): handle feature #451
