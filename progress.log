@@ -75226,3 +75226,4 @@
 2025-03-26 15:56:00 +0700 - refactor(config): improve feature #450
 2025-03-27 16:4:00 +0700 - test(ui): update feature #494
 2025-03-27 9:55:00 +0700 - refactor(auth): optimize feature #494
+2025-03-28 15:28:00 +0700 - fix(core): handle feature #282
