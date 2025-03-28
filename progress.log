@@ -73857,3 +73857,4 @@
 2025-03-27 13:14:00 +0700 - chore(config): handle feature #217
 2025-03-27 9:31:00 +0700 - chore(auth): handle feature #217
 2025-03-28 13:26:00 +0700 - fix(ui): update feature #365
+2025-03-28 15:41:00 +0700 - refactor(db): optimize feature #365
