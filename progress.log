@@ -71205,3 +71205,4 @@
 2025-03-28 16:20:00 +0700 - perf(ui): add feature #494
 2025-03-28 11:12:00 +0700 - refactor(ui): add feature #494
 2025-03-29 9:43:00 +0700 - feat(config): handle feature #478
+2025-03-29 9:58:00 +0700 - fix(core): improve feature #478
