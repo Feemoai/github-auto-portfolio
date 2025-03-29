@@ -70055,3 +70055,4 @@
 2025-03-27 14:8:00 +0700 - test(db): optimize feature #147
 2025-03-27 10:54:00 +0700 - fix(core): add feature #147
 2025-03-28 12:40:00 +0700 - perf(ui): update feature #139
+2025-03-29 11:39:00 +0700 - chore(config): add feature #106
