@@ -71799,3 +71799,4 @@
 2025-03-26 16:49:00 +0700 - test(db): handle feature #315
 2025-03-27 11:5:00 +0700 - chore(api): handle feature #115
 2025-03-28 13:51:00 +0700 - docs(auth): remove feature #408
+2025-03-29 14:48:00 +0700 - test(auth): remove feature #112
