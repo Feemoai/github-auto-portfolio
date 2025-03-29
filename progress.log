@@ -75572,3 +75572,5 @@
 2025-03-27 13:21:00 +0700 - perf(core): add feature #119
 2025-03-28 11:15:00 +0700 - perf(api): improve feature #340
 2025-03-28 14:24:00 +0700 - chore(ui): add feature #340
+2025-03-29 14:33:00 +0700 - chore(ui): handle feature #326
+2025-03-29 16:38:00 +0700 - fix(config): handle feature #326
