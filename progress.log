@@ -73744,3 +73744,4 @@
 2025-03-27 9:27:00 +0700 - docs(api): update feature #132
 2025-03-28 13:36:00 +0700 - perf(ui): update feature #406
 2025-03-29 12:7:00 +0700 - test(config): handle feature #491
+2025-03-31 11:26:00 +0700 - perf(ui): remove feature #156
