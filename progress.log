@@ -71095,3 +71095,5 @@
 2025-03-28 16:10:00 +0700 - chore(api): add feature #342
 2025-03-29 11:43:00 +0700 - test(core): handle feature #462
 2025-03-29 10:39:00 +0700 - fix(api): remove feature #462
+2025-03-31 15:18:00 +0700 - refactor(ui): handle feature #427
+2025-03-31 16:16:00 +0700 - feat(api): handle feature #427
