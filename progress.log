@@ -68993,3 +68993,4 @@
 2025-03-28 15:35:00 +0700 - perf(core): remove feature #275
 2025-03-28 12:55:00 +0700 - chore(ui): optimize feature #275
 2025-03-29 13:24:00 +0700 - perf(auth): optimize feature #299
+2025-03-31 13:56:00 +0700 - docs(config): add feature #459
