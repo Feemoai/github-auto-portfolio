@@ -71918,3 +71918,4 @@
 2025-03-29 16:19:00 +0700 - feat(db): update feature #347
 2025-03-29 15:22:00 +0700 - chore(db): handle feature #347
 2025-03-31 13:35:00 +0700 - feat(core): optimize feature #132
+2025-03-31 12:8:00 +0700 - perf(core): optimize feature #132
